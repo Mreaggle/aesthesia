@@ -84,10 +84,11 @@ Publish the international home of Aesthesia: five complete books of _The Aesthes
 - [x] Rename the canonical slug, portrait assets, and saved art prompt to `anthrax`.
 - [x] Add regression validation requiring the canonical Anthrax record.
 - [x] Re-run the complete verification suite.
-- [ ] Publish the canonical correction and verify both language routes.
+- [x] Publish the canonical correction and verify both language routes.
 
 ### Anthrax Verification
 
 - 2026-08-04: Confirmed zero occurrences of the superseded name in the working tree.
 - 2026-08-04: Verified 61 entities and 85 relationship edges after changing the canonical slug to `anthrax`.
 - 2026-08-04: Formatting, lint, Astro check, four unit tests, 152-page build, link audit, and six desktop/mobile Playwright tests passed.
+- 2026-08-04: CI and Pages deployment passed for `d607892`; both Anthrax routes returned HTTP 200, while the superseded route returned HTTP 404.
