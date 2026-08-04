@@ -67,7 +67,7 @@ Publish the international home of Aesthesia: five complete books of _The Aesthes
 - [x] Add localized routes for rites, chronology, gallery, glossary, messengers, about, and contributions.
 - [x] Extend translation validators and Playwright coverage.
 - [x] Re-run formatting, type checks, tests, build, and link audit.
-- [ ] Deploy the localization correction and verify the public routes.
+- [x] Deploy the localization correction and verify the public routes.
 
 ### Localization Verification
 
@@ -75,3 +75,4 @@ Publish the international home of Aesthesia: five complete books of _The Aesthes
 - 2026-08-04: Verified 61 aligned PT-BR pantheon records, 12 localized rites, and 18 localized chronology events.
 - 2026-08-04: ESLint, Prettier, Astro check, all four unit tests, production build, and internal-link audit passed.
 - 2026-08-04: All six Playwright cases passed on desktop and mobile, including route-preserving language switching.
+- 2026-08-04: CI and GitHub Pages deployment passed for commit `240dddc`; the localized deity route returned HTTP 200 with Portuguese content.
