@@ -1,0 +1,3 @@
+# The Messengers Beneath the Skin
+
+Apply the exact frozen master prompt in a landscape anatomical allegory with naive medieval anatomy: ten nonhuman messenger motifs move through a flat symbolic living body—dopamine as seeking gold keys, serotonin as distributed regulating tide, norepinephrine as alert bells, glutamate as branching learning fire, GABA as blue gatekeepers, acetylcholine as attentive scribes and muscle bridges, endorphins as red relief currents, oxytocin as context-dependent braided bridges, cortisol as dawn mobilization tide, melatonin as dark-water night keeper. They are currents and heralds, never crowned or enthroned, no labels or text.
