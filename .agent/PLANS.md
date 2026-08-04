@@ -19,7 +19,7 @@ Publish the international home of Aesthesia: five complete books of _The Aesthes
 - [x] Implement the home, reader, encyclopedia, manuscript-style graph, chronology, gallery, glossary, rites, search, reading settings, RSS, sitemap, offline support, and accessible responsive navigation.
 - [x] Add governance, contribution, security, conduct, dual licenses, templates, CI, and Pages workflow.
 - [x] Run prohibited-language audit, data validations, lint, typecheck, unit tests, Playwright, link checks, and production build.
-- [ ] Commit and publish `Mreaggle/aesthesia` with the `The First Illumination` release if remote authentication is valid.
+- [x] Commit and publish `Mreaggle/aesthesia` with the `The First Illumination` release after remote authentication became valid.
 
 ## Acceptance Checks
 
@@ -52,4 +52,8 @@ Publish the international home of Aesthesia: five complete books of _The Aesthes
 
 ## Publication Log
 
-Pending remote availability and authentication checks.
+- 2026-08-04: Created the public `Mreaggle/aesthesia` repository and pushed three organized implementation commits.
+- 2026-08-04: Configured the requested description and repository topics.
+- 2026-08-04: Public CI completed successfully.
+- 2026-08-04: Enabled GitHub Pages through Actions; build and deployment completed successfully at `https://mreaggle.github.io/aesthesia/`.
+- 2026-08-04: Prepared the `The First Illumination` release from the verified final tree.
