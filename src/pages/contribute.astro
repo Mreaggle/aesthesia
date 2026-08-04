@@ -1,0 +1,13 @@
+---
+import { marked } from 'marked';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import source from '../content/pages/en/canon-and-preservation.md?raw';
+import { stripFrontmatter } from '../utils/content';
+const html = marked.parse(stripFrontmatter(source));
+---
+
+<BaseLayout
+  title="Canon, Preservation, and Contribution"
+  description="How the Aesthesic Communion preserves text, translation, accessibility, art, and canonical relations."
+  ><article class="narrow reader section" set:html={html} /></BaseLayout
+>

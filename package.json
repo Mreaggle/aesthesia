@@ -1,0 +1,46 @@
+{
+  "name": "aesthesia",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "npm run validate && astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write .",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "check:links": "tsx scripts/check-links.ts",
+    "validate": "tsx scripts/validate-pantheon.ts && tsx scripts/validate-relations.ts && tsx scripts/validate-translations.ts && tsx scripts/validate-content.ts",
+    "export:books": "tsx scripts/export-books.ts"
+  },
+  "dependencies": {
+    "@astrojs/mdx": "^7.0.5",
+    "@astrojs/sitemap": "^3.7.3",
+    "astro": "^7.1.6",
+    "marked": "^14.1.3",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.10",
+    "@astrojs/compiler-binding-linux-x64-gnu": "^0.3.2",
+    "@playwright/test": "^1.62.1",
+    "@rolldown/binding-linux-x64-gnu": "^1.2.2",
+    "@types/node": "^22.7.4",
+    "@typescript-eslint/eslint-plugin": "^8.8.0",
+    "@typescript-eslint/parser": "^8.8.0",
+    "eslint": "^9.11.1",
+    "eslint-plugin-astro": "^1.3.1",
+    "node": "22.12.0",
+    "prettier": "^3.3.3",
+    "prettier-plugin-astro": "^0.14.1",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.2",
+    "vitest": "^4.1.10"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

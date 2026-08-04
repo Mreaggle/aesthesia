@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import chronologyData from '../../data/chronology.json';
+const chronology = chronologyData as Array<{
+  age?: string;
+  era?: string;
+  title?: string;
+  description: string;
+  book?: string;
+}>;
+---
+
+<BaseLayout
+  title="The Chronology of Awakening"
+  description="The cosmological chronology of Aesthesia, from the unfelt cosmos to the living Communion."
+>
+  <section class="hero" style="min-height:42vh">
+    <div class="hero-inner">
+      <p class="kicker">Matter · Presence · Communion</p><h1>The Chronology of Awakening</h1>
+    </div>
+  </section>
+  <div class="narrow timeline">
+    {
+      chronology.map((entry) => (
+        <article>
+          <>
+            <p class="kicker">{entry.age ?? entry.era ?? entry.book ?? 'The Aesthesiad'}</p>
+            <h2>{entry.title ?? entry.age ?? entry.era}</h2>
+            <p>{entry.description}</p>
+          </>
+        </article>
+      ))
+    }
+  </div>
+</BaseLayout>

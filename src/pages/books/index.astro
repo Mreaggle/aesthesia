@@ -1,0 +1,68 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const books = [
+  [
+    '01',
+    'I',
+    'The Waking of Matter',
+    'The awakening of felt presence within the long transformations of living matter.',
+  ],
+  [
+    '02',
+    'II',
+    'The Veil of Psyche',
+    'How sensation becomes a life that can say: this happens to me.',
+  ],
+  [
+    '03',
+    'III',
+    'The Children of the Pulse',
+    'The arising of the emotional powers and their messengers beneath the skin.',
+  ],
+  [
+    '04',
+    'IV',
+    'The Discord of the Inner Temple',
+    'The war of excess, denial, deception, memory, and proportion.',
+  ],
+  [
+    '05',
+    'V',
+    'The Concord of the Living',
+    'The first rites, temples, guardians, and Communion of all who feel.',
+  ],
+];
+---
+
+<BaseLayout
+  title="The Aesthesiad"
+  description="The five foundational sacred books of the Aesthesic Tradition."
+>
+  <section class="hero" style="min-height:48vh">
+    <div class="hero-inner">
+      <p class="kicker">The foundational epic</p><h1>The Aesthesiad</h1><p class="lede">
+        Five illuminations of matter, presence, passion, discord, and living concord.
+      </p>
+    </div>
+  </section>
+  <div class="shell grid">
+    {
+      books.map(([slug, roman, title, description]) => (
+        <article class="card">
+          <img
+            src={`/aesthesia/art/books/book-${slug}.webp`}
+            alt={`Illuminated cover of Book ${roman}, ${title}`}
+          />
+          <>
+            <p class="kicker">Book {roman}</p>
+            <h2>{title}</h2>
+            <p>{description}</p>
+          </>
+          <a class="button" href={`/aesthesia/books/book-${slug}/`}>
+            Read Book {roman}
+          </a>
+        </article>
+      ))
+    }
+  </div>
+</BaseLayout>

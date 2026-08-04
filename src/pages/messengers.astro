@@ -1,0 +1,19 @@
+---
+import { marked } from 'marked';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import source from '../content/pages/en/messengers-beneath-the-skin.md?raw';
+import { stripFrontmatter } from '../utils/content';
+const html = marked.parse(stripFrontmatter(source));
+---
+
+<BaseLayout
+  title="The Messengers Beneath the Skin"
+  description="The sacred currents and gatekeepers through which divine powers leave overlapping marks in living bodies."
+>
+  <section class="hero" style="min-height:40vh">
+    <div class="hero-inner">
+      <p class="kicker">Heralds · Currents · Gates</p><h1>The Messengers Beneath the Skin</h1>
+    </div>
+  </section>
+  <article class="narrow reader" set:html={html} />
+</BaseLayout>

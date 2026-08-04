@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="title desc">
+  <title id="title">The sigil of Aesthesia</title><desc id="desc">An eye opens within a golden spiral and living membrane.</desc>
+  <circle cx="100" cy="100" r="92" fill="#efe2bf" stroke="#a77a22" stroke-width="5"/>
+  <path d="M28 102c31-43 113-43 144 0-31 43-113 43-144 0Z" fill="#173f78" stroke="#5e1f24" stroke-width="5"/>
+  <ellipse cx="100" cy="102" rx="37" ry="42" fill="#ead08a" stroke="#201713" stroke-width="4"/>
+  <path d="M104 76c-31 3-35 45-6 52 24 6 39-17 28-34-8-13-29-12-34 2-4 11 7 22 18 17 8-4 8-15 1-18" fill="none" stroke="#5e1f24" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#b88a2f"><circle cx="100" cy="12" r="5"/><circle cx="100" cy="188" r="5"/><circle cx="12" cy="100" r="5"/><circle cx="188" cy="100" r="5"/></g>
+</svg>

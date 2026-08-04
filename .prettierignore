@@ -1,0 +1,5 @@
+dist
+.astro
+src/content/books
+public/art
+package-lock.json

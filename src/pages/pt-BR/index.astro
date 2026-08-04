@@ -1,0 +1,73 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import glossary from '../../../translations/pt-BR/glossary.json';
+import book1 from '../../../translations/pt-BR/summaries/book-01.json';
+import book2 from '../../../translations/pt-BR/summaries/book-02.json';
+import book3 from '../../../translations/pt-BR/summaries/book-03.json';
+import book4 from '../../../translations/pt-BR/summaries/book-04.json';
+import book5 from '../../../translations/pt-BR/summaries/book-05.json';
+const summaries = [book1, book2, book3, book4, book5] as any[];
+---
+
+<BaseLayout
+  lang="pt-BR"
+  title="Estésia — O mundo vivo, sentido"
+  description="Páginas fundamentais em português brasileiro da Tradição Estésica."
+>
+  <section class="hero">
+    <div class="hero-inner">
+      <img
+        class="sigil"
+        src="/aesthesia/art/symbols/aesthesia.svg"
+        alt="O olho dentro da espiral, símbolo de Estésia"
+      /><p class="kicker">Tradição Estésica</p><h1>Estésia</h1><p class="lede">
+        Antes que o mundo pudesse ser amado, temido ou lamentado, primeiro precisou ser sentido.
+      </p><div class="actions">
+        <a class="button primary" href="#estesiada">Conheça A Estesiada</a><a
+          class="button"
+          href="/aesthesia/">English canon</a
+        >
+      </div>
+    </div>
+  </section>
+  <section class="shell illuminated">
+    <h2>A Comunhão Estésica</h2><p>
+      A Estésia é uma religião politeísta, pagã, poética e devocional. Honra o corpo vivo como lugar
+      de manifestação, a sensibilidade como fonte de dever e a dúvida como companheira possível da
+      reverência.
+    </p><blockquote class="quote">
+      Nenhuma criatura viva está fora de Estésia enquanto algo dentro dela ainda puder ser ferido,
+      confortado, atraído, repelido, lembrado ou amado.
+    </blockquote>
+  </section>
+  <section id="estesiada" class="shell section">
+    <header class="section-title">
+      <p class="kicker">A epopeia fundamental</p><h2>A Estesiada</h2>
+    </header><div class="grid">
+      {
+        summaries.map((item, i) => (
+          <article class="card">
+            <>
+              <p class="kicker">Livro {i + 1}</p>
+              <h3>{item.titlePt ?? item.title ?? `Livro ${i + 1}`}</h3>
+              <p>{item.summaryPt ?? item.summary ?? item.resumo}</p>
+              <a href={`/aesthesia/books/book-0${i + 1}/`}>Ler o cânone inglês →</a>
+            </>
+          </article>
+        ))
+      }
+    </div>
+  </section>
+  <section class="narrow section">
+    <h2>Glossário fundamental</h2>{
+      (glossary as any[]).map((entry) => (
+        <article>
+          <>
+            <h3>{entry.term}</h3>
+            <p>{entry.definition}</p>
+          </>
+        </article>
+      ))
+    }
+  </section>
+</BaseLayout>

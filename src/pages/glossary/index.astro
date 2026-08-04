@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SearchFilter from '../../components/SearchFilter.astro';
+import glossaryData from '../../content/glossary/en/foundational.json';
+const glossary = glossaryData as Array<{ term: string; definition: string; canonical?: string }>;
+---
+
+<BaseLayout
+  title="The Aesthesic Glossary"
+  description="Foundational names and concepts of Aesthesia and the Aesthesic Tradition."
+>
+  <section class="hero" style="min-height:40vh">
+    <div class="hero-inner"><p class="kicker">Names as vessels</p><h1>Glossary</h1></div>
+  </section>
+  <div class="narrow">
+    <SearchFilter />
+    {
+      glossary.map((entry) => (
+        <article class="card" style="margin-bottom:1rem" data-catalog-card>
+          <h2>{entry.term}</h2>
+          {entry.canonical && <p class="kicker">{entry.canonical}</p>}
+          <p>{entry.definition}</p>
+        </article>
+      ))
+    }
+  </div>
+</BaseLayout>

@@ -1,0 +1,56 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SearchFilter from '../../components/SearchFilter.astro';
+import RelationshipGraph from '../../components/RelationshipGraph.astro';
+import pantheonData from '../../data/pantheon.json';
+import relationshipsData from '../../data/relationships.json';
+import { domainText, type Deity, type Relationship } from '../../utils/content';
+const pantheon = pantheonData as Deity[];
+const relationships = relationshipsData as Relationship[];
+---
+
+<BaseLayout
+  title="The Aesthesic Pantheon"
+  description="The complete encyclopedia and illuminated relationship map of the divine powers of Aesthesia."
+>
+  <section class="hero" style="min-height:48vh">
+    <div class="hero-inner">
+      <p class="kicker">The many presences</p><h1>The Aesthesic Pantheon</h1><p class="lede">
+        No power is condemned for arising. Each is called to a place, a proportion, and a living
+        relation.
+      </p>
+    </div>
+  </section>
+  <section class="shell section">
+    <SearchFilter />
+    <div class="grid">
+      {
+        pantheon.map((deity) => (
+          <article class="card" data-catalog-card data-domain={domainText(deity.domain)}>
+            <img
+              src={`/aesthesia/art/deities/${deity.slug}.webp`}
+              alt={
+                deity.alt ?? `Illuminated portrait of ${deity.name}, ${domainText(deity.domain)}`
+              }
+            />
+            <p class="kicker">{deity.chorus ?? 'The Aesthesic Pantheon'}</p>
+            <>
+              <h2>{deity.name}</h2>
+              <p class="domain">{domainText(deity.domain)}</p>
+            </>
+            <>
+              <p>{deity.personality}</p>
+              <a href={`/aesthesia/pantheon/${deity.slug}/`}>Enter the shrine →</a>
+            </>
+          </article>
+        ))
+      }
+    </div>
+  </section>
+  <section class="shell section">
+    <header class="section-title">
+      <p class="kicker">Genealogy and constellation</p><h2>The Illuminated Relations</h2>
+    </header>
+    <RelationshipGraph deities={pantheon} relationships={relationships} />
+  </section>
+</BaseLayout>

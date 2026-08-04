@@ -1,0 +1,43 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import artworksData from '../../data/artworks.json';
+const record = artworksData as any;
+const artworks = [...(record.portraits ?? []), ...(record.scenes ?? [])] as Array<{
+  slug: string;
+  title?: string;
+  path: string;
+  alt: string;
+  placeholder?: boolean;
+  entity?: string;
+  description?: string;
+}>;
+---
+
+<BaseLayout
+  title="The Gallery of Presences"
+  description="Sacred iconography of the Aesthesic Pantheon and the foundational scenes of The Aesthesiad."
+>
+  <section class="hero" style="min-height:42vh">
+    <div class="hero-inner">
+      <p class="kicker">Gold, pigment, memory</p><h1>The Gallery of Presences</h1><p class="lede">
+        Images are thresholds: neither prisons for the gods nor empty ornaments, but places of
+        encounter.
+      </p>
+    </div>
+  </section>
+  <div class="shell grid">
+    {
+      artworks.map((art) => (
+        <figure class="card" data-catalog-card>
+          <img src={`/aesthesia${art.path}`} alt={art.alt} />
+          <figcaption>
+            <p>{art.description}</p>
+            {art.placeholder && (
+              <p class="notice">Illuminated placeholder awaiting final painted icon.</p>
+            )}
+          </figcaption>
+        </figure>
+      ))
+    }
+  </div>
+</BaseLayout>

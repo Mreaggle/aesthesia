@@ -1,0 +1,73 @@
+---
+import { marked } from 'marked';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ReadingTools from '../../components/ReadingTools.astro';
+import { frontmatterValue, stripFrontmatter } from '../../utils/content';
+
+export async function getStaticPaths() {
+  const files = import.meta.glob('../../content/books/en/aesthesiad/book-*/**/*.{md,mdx}', {
+    query: '?raw',
+    import: 'default',
+    eager: true,
+  }) as Record<string, string>;
+  const grouped = new Map<string, string[]>();
+  for (const [path, source] of Object.entries(files)) {
+    const slug = path.match(/(book-\d+)/)?.[1];
+    if (!slug) continue;
+    grouped.set(slug, [...(grouped.get(slug) ?? []), source]);
+  }
+  return [...grouped.entries()].map(([slug, sources]) => ({
+    params: { slug },
+    props: { source: sources.join('\n\n'), slug },
+  }));
+}
+const { source, slug } = Astro.props as { source: string; slug: string };
+const title = frontmatterValue(source, 'title', slug.replace('-', ' '));
+const description = frontmatterValue(source, 'summary', `A sacred book of The Aesthesiad.`);
+const clean = stripFrontmatter(source);
+const headings = [...clean.matchAll(/^##\s+(.+)$/gm)].map((match) => ({
+  title: match[1] ?? '',
+  id: (match[1] ?? '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/(^-|-$)/g, ''),
+}));
+const html = await marked.parse(clean, { gfm: true });
+---
+
+<BaseLayout title={`${title} — The Aesthesiad`} description={description}>
+  <div class="shell reader-layout">
+    <aside class="reader-nav no-print">
+      <p class="kicker">In this book</p>
+      <ol>
+        {
+          headings.map((heading) => (
+            <li>
+              <a href={`#${heading.id}`}>{heading.title}</a>
+            </li>
+          ))
+        }
+      </ol>
+      <p><a href="/aesthesia/books/">All five books</a></p>
+    </aside>
+    <article>
+      <p class="kicker">The Aesthesiad</p>
+      <h1 style="font-size:clamp(2rem,6vw,4rem)">{title}</h1>
+      <ReadingTools />
+      <div class="reader" data-book={slug} set:html={html} />
+    </article>
+  </div>
+  <script is:inline>
+    document.querySelectorAll('.reader h2').forEach((heading) => {
+      heading.id = heading.textContent
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/(^-|-$)/g, '');
+    });
+    const book = document.querySelector('[data-book]')?.dataset.book;
+    const save = () => book && localStorage.setItem(`aesthesia-progress-${book}`, String(scrollY));
+    addEventListener('scroll', save, { passive: true });
+    const saved = book && Number(localStorage.getItem(`aesthesia-progress-${book}`));
+    if (saved && location.hash === '') requestAnimationFrame(() => scrollTo(0, saved));
+  </script>
+</BaseLayout>

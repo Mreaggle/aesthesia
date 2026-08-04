@@ -1,0 +1,33 @@
+<div class="filters">
+  <label class="sr-only" for="catalog-search">Search</label>
+  <input id="catalog-search" type="search" placeholder="Search names, domains, symbols…" />
+  <label class="sr-only" for="domain-filter">Domain</label>
+  <select id="domain-filter"><option value="">All domains</option></select>
+</div>
+<p id="search-count" aria-live="polite"></p>
+<script>
+  const cards = [...document.querySelectorAll<HTMLElement>('[data-catalog-card]')];
+  const search = document.querySelector<HTMLInputElement>('#catalog-search');
+  const select = document.querySelector<HTMLSelectElement>('#domain-filter');
+  const count = document.querySelector('#search-count');
+  const domains = [
+    ...new Set(cards.map((card) => card.dataset.domain ?? '').filter(Boolean)),
+  ].sort();
+  domains.forEach((domain) => select?.add(new Option(domain, domain)));
+  const apply = () => {
+    const query = search?.value.trim().toLowerCase() ?? '';
+    const domain = select?.value ?? '';
+    let visible = 0;
+    cards.forEach((card) => {
+      const show =
+        (!query || card.innerText.toLowerCase().includes(query)) &&
+        (!domain || card.dataset.domain === domain);
+      card.hidden = !show;
+      if (show) visible++;
+    });
+    if (count) count.textContent = `${visible} entries shown`;
+  };
+  search?.addEventListener('input', apply);
+  select?.addEventListener('change', apply);
+  apply();
+</script>

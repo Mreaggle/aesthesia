@@ -1,0 +1,101 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description: string;
+  lang?: string;
+  image?: string;
+}
+const {
+  title,
+  description,
+  lang = 'en',
+  image = '/aesthesia/art/scenes/aesthesiad-cover.webp',
+} = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="theme-color" content="#173f78" />
+    <meta name="description" content={description} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content={new URL(image, Astro.site)} />
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/aesthesia/favicon.svg" />
+    <link rel="manifest" href="/aesthesia/manifest.webmanifest" />
+    <link rel="alternate" type="application/rss+xml" title="Aesthesia" href="/aesthesia/rss.xml" />
+    <title>{title}</title>
+    <script is:inline>
+      const saved = localStorage.getItem('aesthesia-theme');
+      if (saved) document.documentElement.dataset.theme = saved;
+      const size = localStorage.getItem('aesthesia-font-size');
+      if (size) document.documentElement.style.setProperty('--reading-size', size);
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to sacred text</a>
+    <div class="progress" aria-hidden="true"></div>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="/aesthesia/">
+          <span class="brand-mark" aria-hidden="true">◉</span>
+          <span>Aesthesia</span>
+        </a>
+        <div class="nav-links">
+          <a href="/aesthesia/books/">The Aesthesiad</a>
+          <a href="/aesthesia/pantheon/">Pantheon</a>
+          <a href="/aesthesia/rites/">Rites</a>
+          <a href="/aesthesia/chronology/">Chronology</a>
+          <a href="/aesthesia/gallery/">Gallery</a>
+          <a href="/aesthesia/glossary/">Glossary</a>
+        </div>
+        <div class="tools">
+          <a
+            class="icon-button"
+            href="/aesthesia/pt-BR/"
+            lang="pt-BR"
+            aria-label="Português brasileiro">PT</a
+          >
+          <button class="icon-button" id="theme-toggle" type="button" aria-label="Toggle night mode"
+            >☾</button
+          >
+        </div>
+      </nav>
+    </header>
+    <main id="main"><slot /></main>
+    <footer class="site-footer">
+      <p>The living record of the Aesthesic Communion · English canon</p>
+      <p>
+        <a href="/aesthesia/about/">About</a> · <a href="/aesthesia/contribute/"
+          >Preservation & contributions</a
+        >
+      </p>
+    </footer>
+    <script is:inline>
+      const button = document.querySelector('#theme-toggle');
+      button?.addEventListener('click', () => {
+        const next = document.documentElement.dataset.theme === 'night' ? '' : 'night';
+        document.documentElement.dataset.theme = next;
+        localStorage.setItem('aesthesia-theme', next);
+      });
+      const progress = document.querySelector('.progress');
+      const updateProgress = () => {
+        const max = document.documentElement.scrollHeight - innerHeight;
+        if (progress) progress.style.width = `${max > 0 ? (scrollY / max) * 100 : 0}%`;
+      };
+      addEventListener('scroll', updateProgress, { passive: true });
+      updateProgress();
+      if ('serviceWorker' in navigator)
+        addEventListener('load', () => navigator.serviceWorker.register('/aesthesia/sw.js'));
+    </script>
+  </body>
+</html>

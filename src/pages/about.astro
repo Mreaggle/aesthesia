@@ -1,0 +1,13 @@
+---
+import { marked } from 'marked';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import source from '../content/pages/en/about-aesthesia.md?raw';
+import { stripFrontmatter } from '../utils/content';
+const html = marked.parse(stripFrontmatter(source));
+---
+
+<BaseLayout
+  title="About Aesthesia"
+  description="An introduction to Aesthesia, Aesthesism, and the living Aesthesic Tradition."
+  ><article class="narrow reader section" set:html={html} /></BaseLayout
+>

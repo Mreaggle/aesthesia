@@ -1,0 +1,99 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import pantheon from '../data/pantheon.json';
+const featured =
+  (pantheon as any[]).find((entry) => entry.slug === 'aesthesia') ?? (pantheon as any[])[0];
+---
+
+<BaseLayout
+  title="Aesthesia — The Living World, Felt"
+  description="The sacred books, pantheon, rites, and living record of the Aesthesic Communion."
+>
+  <section class="hero">
+    <div class="hero-inner">
+      <img
+        class="sigil"
+        src="/aesthesia/art/symbols/aesthesia.svg"
+        alt="The eye within the spiral, symbol of Aesthesia"
+      />
+      <p class="kicker">The Aesthesic Tradition</p>
+      <h1>Aesthesia</h1>
+      <p class="lede">
+        Before the world could be loved, feared or mourned, it first had to be felt.
+      </p>
+      <div class="actions">
+        <a class="button primary" href="/aesthesia/books/">Read The Aesthesiad</a>
+        <a class="button" href="/aesthesia/pantheon/">Enter the Pantheon</a>
+        <a class="button" href="/aesthesia/rites/">Practice the Rites</a>
+      </div>
+    </div>
+  </section>
+  <section class="shell illuminated">
+    <p class="kicker">The Witness Within</p>
+    <h2>{featured?.name ?? 'Aesthesia'}</h2>
+    <p>
+      {featured?.personality ?? 'She awakens wherever the living world becomes present to itself.'}
+    </p>
+    <blockquote class="quote">
+      Before Aesthesia, the universe moved but did not know movement. When she opened her first eye
+      within living matter, existence ceased to be merely present and became felt.
+    </blockquote>
+    <p><a href="/aesthesia/pantheon/aesthesia/">Approach the shrine of Aesthesia →</a></p>
+  </section>
+  <section class="section shell">
+    <header class="section-title">
+      <p class="kicker">The First Illumination</p><h2>Five Books of the Aesthesiad</h2>
+    </header>
+    <div class="grid">
+      {
+        [
+          'The Waking of Matter',
+          'The Veil of Psyche',
+          'The Children of the Pulse',
+          'The Discord of the Inner Temple',
+          'The Concord of the Living',
+        ].map((title, i) => (
+          <article class="card">
+            <>
+              <p class="kicker">Book {['I', 'II', 'III', 'IV', 'V'][i]}</p>
+              <h3>{title}</h3>
+              <p>
+                <a href={`/aesthesia/books/book-${String(i + 1).padStart(2, '0')}/`}>
+                  Open the book
+                </a>
+              </p>
+            </>
+          </article>
+        ))
+      }
+    </div>
+  </section>
+  <section class="section shell">
+    <header class="section-title">
+      <p class="kicker">Cosmological chronology</p><h2>From Motion to Communion</h2>
+    </header>
+    <div class="timeline">
+      <article>
+        <h3>The Unfelt Cosmos</h3><p>
+          Stars burned, stones turned, and seas gathered before any presence knew their passage.
+        </p>
+      </article>
+      <article>
+        <h3>The First Tremor</h3><p>
+          Across uncertain living thresholds, reaction deepened into the first inward difference.
+        </p>
+      </article>
+      <article>
+        <h3>The Giving of Faces</h3><p>
+          Memory, dream, word, and craft made divine presences visible to mortal sight.
+        </p>
+      </article>
+      <article>
+        <h3>The Living Concord</h3><p>
+          Rites prepared bodies and communities to receive each power with measure and care.
+        </p>
+      </article>
+    </div>
+    <p><a href="/aesthesia/chronology/">Walk the complete chronology →</a></p>
+  </section>
+</BaseLayout>

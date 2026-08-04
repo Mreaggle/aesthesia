@@ -1,0 +1,102 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import pantheonData from '../../data/pantheon.json';
+import relationshipsData from '../../data/relationships.json';
+import { domainText, type Deity, type Relationship } from '../../utils/content';
+const pantheon = pantheonData as Deity[];
+const relationships = relationshipsData as Relationship[];
+export function getStaticPaths() {
+  return (pantheonData as Deity[]).map((deity) => ({
+    params: { slug: deity.slug },
+    props: { deity },
+  }));
+}
+const { deity } = Astro.props as { deity: Deity };
+const relatedRelations = relationships.filter(
+  (r) => r.source === deity.slug || r.target === deity.slug,
+);
+const bySlug = Object.fromEntries(pantheon.map((entry) => [entry.slug, entry]));
+const list = (items?: string[]) =>
+  items?.length ? items.join(' · ') : 'Held in the unwritten tradition.';
+---
+
+<BaseLayout
+  title={`${deity.name} — The Aesthesic Pantheon`}
+  description={`${deity.name}: ${domainText(deity.domain)}. ${deity.personality}`}
+>
+  <article class="shell section">
+    <div class="grid deity-hero">
+      <figure class="card">
+        <img
+          src={`/aesthesia/art/deities/${deity.slug}.webp`}
+          alt={deity.alt ?? `Illuminated portrait of ${deity.name}`}
+        />
+        <figcaption>{deity.visualDescription}</figcaption>
+      </figure>
+      <header>
+        <p class="kicker">{deity.chorus ?? 'The Aesthesic Pantheon'}</p>
+        <h1 style="font-size:clamp(2.5rem,7vw,5rem)">{deity.name}</h1>
+        <p class="lede">{domainText(deity.domain)}</p>
+        <p><strong>Pronunciation:</strong> {deity.pronunciation}</p>
+        <p><strong>Epithets:</strong> {list(deity.epithets)}</p>
+        <blockquote class="quote">{deity.invocation}</blockquote>
+      </header>
+    </div>
+    <section class="illuminated">
+      <h2>Presence and Temper</h2><p>{deity.personality}</p><p>{deity.behavior}</p>
+      <h3>Virtues</h3><p>{list(deity.virtues)}</p><h3>Perils</h3><p>{list(deity.dangers)}</p>
+    </section>
+    <div class="grid">
+      <section>
+        <h2>Iconography</h2><p><strong>Appearance:</strong> {deity.appearance}</p><p>
+          <strong>Vestments:</strong>
+          {deity.vestments}
+        </p><p><strong>Posture:</strong> {deity.posture}</p><p>
+          <strong>Expression:</strong>
+          {deity.expression}
+        </p><p><strong>Symbols:</strong> {list(deity.symbols)}</p><p>
+          <strong>Ritual object:</strong>
+          {deity.ritualObject}
+        </p>
+      </section>
+      <section>
+        <h2>Living Correspondences</h2><p><strong>Sacred animal:</strong> {deity.sacredAnimal}</p><p
+        >
+          <strong>Plant:</strong>
+          {deity.plant}
+        </p><p><strong>Colors:</strong> {list(deity.colors)}</p><p>
+          <strong>Element:</strong>
+          {deity.element}
+        </p><p><strong>In the body:</strong> {list(deity.bodilyManifestations)}</p><p>
+          <strong>In society:</strong>
+          {list(deity.socialManifestations)}
+        </p>
+      </section>
+    </div>
+    <section>
+      <h2>The Principal Myth</h2><p>{(deity as any).primaryMyth ?? deity.principalMyth}</p>
+    </section>
+    <section><h2>Hymn</h2><blockquote class="quote">{deity.hymn}</blockquote></section>
+    <section>
+      <h2>Relations</h2><p><strong>Family:</strong> {list(deity.family)}</p><p>
+        <strong>Allies:</strong>
+        {list(deity.allies)}
+      </p><p><strong>Rivals:</strong> {list(deity.rivals)}</p>
+      <ul>
+        {
+          relatedRelations.map((relation) => {
+            const otherSlug = relation.source === deity.slug ? relation.target : relation.source;
+            const other = bySlug[otherSlug];
+            return (
+              <li>
+                <a href={`/aesthesia/pantheon/${otherSlug}/`}>{other?.name ?? otherSlug}</a> —{' '}
+                {relation.type.replaceAll('_', ' ')}
+              </li>
+            );
+          })
+        }
+      </ul>
+    </section>
+    <section><h2>In The Aesthesiad</h2><p>{list(deity.books)}</p></section>
+  </article>
+</BaseLayout>

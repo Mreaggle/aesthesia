@@ -1,0 +1,16 @@
+name: Textual or data correction
+description: Report a canonical inconsistency, broken relation, translation issue, or accessibility defect.
+body:
+  - type: textarea
+    id: location
+    attributes:
+      label: Location
+      description: Link or path to the affected text, record, or page.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Proposed correction
+    validations:
+      required: true
