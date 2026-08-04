@@ -1,0 +1,62 @@
+---
+import { marked } from 'marked';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { frontmatterValue, stripFrontmatter } from '../../../utils/content';
+const sources = import.meta.glob('../../../content/rites/pt-BR/*.md', {
+  query: '?raw',
+  import: 'default',
+  eager: true,
+}) as Record<string, string>;
+const riteOrder = [
+  'primeira-luz-de-euphrosyne',
+  'aguas-imoveis-de-hesychia',
+  'mesa-de-charis',
+  'lamparina-de-psyche',
+  'poco-de-mnemosyne',
+  'taca-de-lethe',
+  'forja-de-orge',
+  'escudo-de-phobos',
+  'estrada-de-horme',
+  'veu-de-aidos',
+  'vigilia-de-penthos',
+  'concordia-de-harmonia',
+];
+const rites = Object.entries(sources)
+  .map(([path, source]) => ({
+    slug: path.split('/').pop()?.replace('.md', '') ?? '',
+    title: frontmatterValue(source, 'title', 'Rito'),
+    deity: frontmatterValue(source, 'deity', ''),
+    duration: frontmatterValue(source, 'duration', ''),
+    html: marked.parse(stripFrontmatter(source)),
+  }))
+  .sort((a, b) => riteOrder.indexOf(a.slug) - riteOrder.indexOf(b.slug));
+---
+
+<BaseLayout
+  lang="pt-BR"
+  title="Os Ritos de Estésia"
+  description="Doze práticas devocionais seguras e realizáveis da Tradição Estésica."
+>
+  <section class="hero" style="min-height:44vh">
+    <div class="hero-inner">
+      <p class="kicker">Corpo · Relação · Medida</p>
+      <h1>Os Ritos Iniciais</h1>
+      <p class="lede">
+        Estas práticas preparam atenção, corpo e comunidade para a presença divina. Não prometem
+        cura nem recompensa; pedem honestidade, cuidado e proporção.
+      </p>
+    </div>
+  </section>
+  <div class="narrow">
+    {
+      rites.map((rite, i) => (
+        <article class="illuminated" id={rite.slug}>
+          <p class="kicker">
+            Rito {i + 1} · {rite.deity} · {rite.duration}
+          </p>
+          <div set:html={rite.html} />
+        </article>
+      ))
+    }
+  </div>
+</BaseLayout>

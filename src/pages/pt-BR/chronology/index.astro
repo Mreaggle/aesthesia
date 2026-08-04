@@ -1,0 +1,33 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import chronology from '../../../../translations/pt-BR/chronology.json';
+---
+
+<BaseLayout
+  lang="pt-BR"
+  title="A Cronologia do Despertar"
+  description="A cronologia cosmológica de Estésia, do cosmos não sentido à Comunhão viva."
+>
+  <section class="hero" style="min-height:42vh">
+    <div class="hero-inner">
+      <p class="kicker">Matéria · Presença · Comunhão</p>
+      <h1>A Cronologia do Despertar</h1>
+      <p class="lede">
+        Das primeiras fornalhas estelares à página que continua aberta em todos os seres que sentem.
+      </p>
+    </div>
+  </section>
+  <div class="narrow timeline">
+    {
+      chronology.map((entry) => (
+        <article>
+          <p class="kicker">
+            {entry.age} · {entry.book}
+          </p>
+          <h2>{entry.title}</h2>
+          <p>{entry.description}</p>
+        </article>
+      ))
+    }
+  </div>
+</BaseLayout>

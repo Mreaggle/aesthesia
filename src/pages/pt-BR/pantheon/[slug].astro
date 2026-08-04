@@ -1,0 +1,124 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import pantheonPtData from '../../../../translations/pt-BR/pantheon.json';
+import relationshipsData from '../../../data/relationships.json';
+import { domainText, type Deity, type Relationship } from '../../../utils/content';
+
+const pantheon = pantheonPtData as Deity[];
+const relationships = relationshipsData as Relationship[];
+
+export function getStaticPaths() {
+  return (pantheonPtData as Deity[]).map((deity) => ({
+    params: { slug: deity.slug },
+    props: { deity },
+  }));
+}
+
+const { deity } = Astro.props as { deity: Deity };
+const relatedRelations = relationships.filter(
+  (relation) => relation.source === deity.slug || relation.target === deity.slug,
+);
+const bySlug = Object.fromEntries(pantheon.map((entry) => [entry.slug, entry]));
+const list = (items?: string[]) =>
+  items?.length ? items.join(' · ') : 'Guardado na tradição ainda não escrita.';
+const relationTypes: Record<string, string> = {
+  parent: 'progenitor de',
+  child: 'descendente de',
+  sibling: 'irmandade com',
+  lover: 'amante de',
+  ally: 'aliado de',
+  rival: 'rival de',
+  mirror: 'espelho de',
+  transforms_into: 'transforma-se em',
+  moderates: 'modera',
+  awakens: 'desperta',
+  accompanies: 'acompanha',
+};
+---
+
+<BaseLayout
+  lang="pt-BR"
+  title={`${deity.name} — O Panteão Estésico`}
+  description={`${deity.name}: ${domainText(deity.domain)}. ${deity.personality}`}
+>
+  <article class="shell section">
+    <div class="grid deity-hero">
+      <figure class="card">
+        <img
+          src={`/aesthesia/art/deities/${deity.slug}.webp`}
+          alt={deity.alt ?? `Retrato iluminado de ${deity.name}`}
+        />
+        <figcaption>{deity.visualDescription}</figcaption>
+      </figure>
+      <header>
+        <p class="kicker">{deity.chorus ?? 'O Panteão Estésico'}</p>
+        <h1 style="font-size:clamp(2.5rem,7vw,5rem)">{deity.name}</h1>
+        <p class="lede">{domainText(deity.domain)}</p>
+        <p><strong>Pronúncia:</strong> {deity.pronunciation}</p>
+        <p><strong>Epítetos:</strong> {list(deity.epithets)}</p>
+        <blockquote class="quote">{deity.invocation}</blockquote>
+      </header>
+    </div>
+    <section class="illuminated">
+      <h2>Presença e temperamento</h2>
+      <p>{deity.personality}</p>
+      <p>{deity.behavior}</p>
+      <h3>Virtudes</h3>
+      <p>{list(deity.virtues)}</p>
+      <h3>Perigos</h3>
+      <p>{list(deity.dangers)}</p>
+    </section>
+    <div class="grid">
+      <section>
+        <h2>Iconografia</h2>
+        <p><strong>Aparência:</strong> {deity.appearance}</p>
+        <p><strong>Vestes:</strong> {deity.vestments}</p>
+        <p><strong>Postura:</strong> {deity.posture}</p>
+        <p><strong>Expressão:</strong> {deity.expression}</p>
+        <p><strong>Símbolos:</strong> {list(deity.symbols)}</p>
+        <p><strong>Objeto ritual:</strong> {deity.ritualObject}</p>
+      </section>
+      <section>
+        <h2>Correspondências vivas</h2>
+        <p><strong>Animal sagrado:</strong> {deity.sacredAnimal}</p>
+        <p><strong>Planta:</strong> {deity.plant}</p>
+        <p><strong>Cores:</strong> {list(deity.colors)}</p>
+        <p><strong>Elemento:</strong> {deity.element}</p>
+        <p><strong>No corpo:</strong> {list(deity.bodilyManifestations)}</p>
+        <p><strong>Na sociedade:</strong> {list(deity.socialManifestations)}</p>
+      </section>
+    </div>
+    <section>
+      <h2>O mito principal</h2>
+      <p>{deity.primaryMyth ?? deity.principalMyth}</p>
+    </section>
+    <section>
+      <h2>Hino</h2>
+      <blockquote class="quote">{deity.hymn}</blockquote>
+    </section>
+    <section>
+      <h2>Relações</h2>
+      <p><strong>Família:</strong> {list(deity.family)}</p>
+      <p><strong>Aliados:</strong> {list(deity.allies)}</p>
+      <p><strong>Rivais:</strong> {list(deity.rivals)}</p>
+      <ul>
+        {
+          relatedRelations.map((relation) => {
+            const otherSlug = relation.source === deity.slug ? relation.target : relation.source;
+            const other = bySlug[otherSlug];
+            return (
+              <li>
+                <a href={`/aesthesia/pt-BR/pantheon/${otherSlug}/`}>{other?.name ?? otherSlug}</a> —{' '}
+                {relationTypes[relation.type] ?? relation.type.replaceAll('_', ' ')}
+              </li>
+            );
+          })
+        }
+      </ul>
+    </section>
+    <section>
+      <h2>Em A Estesiada</h2>
+      <p>{list(deity.books)}</p>
+    </section>
+  </article>
+</BaseLayout>

@@ -1,0 +1,106 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import artworksData from '../../../data/artworks.json';
+import pantheonData from '../../../data/pantheon.json';
+
+const names = new Map(
+  (pantheonData as Array<{ slug: string; name: string }>).map((deity) => [deity.slug, deity.name]),
+);
+const sceneCopy: Record<string, { title: string; alt: string }> = {
+  'aesthesiad-cover': {
+    title: 'Capa de A Estesiada',
+    alt: 'Um olho sagrado dentro de uma espiral abre-se sobre estrelas, mar e membranas vivas na capa de A Estesiada.',
+  },
+  'book-01': {
+    title: 'Livro I — O Despertar da Matéria',
+    alt: 'O Primeiro Tremor passa das estrelas antigas à vida oceânica na capa do primeiro livro.',
+  },
+  'book-02': {
+    title: 'Livro II — O Véu de Psyche',
+    alt: 'Psyche ergue um véu luminoso entre sentidos fragmentários e um mundo interior.',
+  },
+  'book-03': {
+    title: 'Livro III — Os Filhos do Pulso',
+    alt: 'Potências emocionais reúnem-se ao redor do pulso de Estésia sob mensageiros corporais ramificados.',
+  },
+  'book-04': {
+    title: 'Livro IV — A Discórdia do Templo Interior',
+    alt: 'O Templo Interior divide-se sob Eris enquanto Harmonia guarda uma chama central.',
+  },
+  'book-05': {
+    title: 'Livro V — A Concórdia dos Vivos',
+    alt: 'Uma comunhão diversa compartilha luz, pão, luto, arte e cuidado no primeiro templo vivo.',
+  },
+  'pantheon-collective': {
+    title: 'O Panteão Estésico',
+    alt: 'O Panteão Estésico organiza-se como constelação iluminada ao redor de Estésia e Psyche.',
+  },
+  'first-tremor': {
+    title: 'O Primeiro Tremor',
+    alt: 'Um primeiro lampejo distribuído de diferença sentida aparece entre criaturas incertas do mar antigo.',
+  },
+  messengers: {
+    title: 'Os Mensageiros Sob a Pele',
+    alt: 'Dez correntes semelhantes a arautos atravessam um corpo vivo simbólico sem tomar a forma de deuses.',
+  },
+  'inner-temple': {
+    title: 'O Templo Interior',
+    alt: 'Uma iluminura do Templo Interior concede a cada potência emocional uma câmara limitada ao redor de um centro vivo.',
+  },
+};
+
+const record = artworksData as {
+  portraits: Array<{ slug: string; path: string; placeholder?: boolean }>;
+  scenes: Array<{ slug: string; path: string; placeholder?: boolean }>;
+};
+const artworks = [
+  ...record.portraits.map((art) => {
+    const name = names.get(art.slug) ?? art.slug;
+    return {
+      ...art,
+      title: name,
+      alt: `Iluminura medieval de ${name}, representada com seus símbolos, atributos e cenário sagrados.`,
+      description: `Retrato devocional de ${name}, preservado na iconografia do Panteão Estésico.`,
+    };
+  }),
+  ...record.scenes.map((art) => ({
+    ...art,
+    title: sceneCopy[art.slug]?.title ?? 'Cena de A Estesiada',
+    alt: sceneCopy[art.slug]?.alt ?? 'Cena sagrada iluminada de A Estesiada.',
+    description: 'Cena canônica preservada como iluminura em pergaminho.',
+  })),
+];
+---
+
+<BaseLayout
+  lang="pt-BR"
+  title="A Galeria das Presenças"
+  description="Iconografia sagrada do Panteão Estésico e cenas fundamentais de A Estesiada."
+>
+  <section class="hero" style="min-height:42vh">
+    <div class="hero-inner">
+      <p class="kicker">Ouro · Pigmento · Memória</p>
+      <h1>A Galeria das Presenças</h1>
+      <p class="lede">
+        Imagens são limiares: não prisões para os deuses nem ornamentos vazios, mas lugares de
+        encontro.
+      </p>
+    </div>
+  </section>
+  <div class="shell grid">
+    {
+      artworks.map((art) => (
+        <figure class="card" data-catalog-card>
+          <img src={`/aesthesia${art.path}`} alt={art.alt} loading="lazy" />
+          <figcaption>
+            <h2>{art.title}</h2>
+            <p>{art.description}</p>
+            {art.placeholder && (
+              <p class="notice">Imagem provisória aguardando a iluminura pintada definitiva.</p>
+            )}
+          </figcaption>
+        </figure>
+      ))
+    }
+  </div>
+</BaseLayout>

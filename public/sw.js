@@ -1,10 +1,15 @@
-const CACHE = 'aesthesia-first-illumination-v1';
+const CACHE = 'aesthesia-first-illumination-v2';
 const SHELL = [
   '/aesthesia/',
   '/aesthesia/books/',
   '/aesthesia/pantheon/',
   '/aesthesia/rites/',
   '/aesthesia/glossary/',
+  '/aesthesia/pt-BR/',
+  '/aesthesia/pt-BR/books/',
+  '/aesthesia/pt-BR/pantheon/',
+  '/aesthesia/pt-BR/rites/',
+  '/aesthesia/pt-BR/glossary/',
   '/aesthesia/manifest.webmanifest',
 ];
 self.addEventListener('install', (event) =>
@@ -31,7 +36,13 @@ self.addEventListener('fetch', (event) => {
             caches.open(CACHE).then((cache) => cache.put(event.request, copy));
             return response;
           })
-          .catch(() => caches.match('/aesthesia/')),
+          .catch(() =>
+            caches.match(
+              new URL(event.request.url).pathname.startsWith('/aesthesia/pt-BR/')
+                ? '/aesthesia/pt-BR/'
+                : '/aesthesia/',
+            ),
+          ),
     ),
   );
 });

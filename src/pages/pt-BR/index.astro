@@ -23,9 +23,9 @@ const summaries = [book1, book2, book3, book4, book5] as any[];
       /><p class="kicker">Tradição Estésica</p><h1>Estésia</h1><p class="lede">
         Antes que o mundo pudesse ser amado, temido ou lamentado, primeiro precisou ser sentido.
       </p><div class="actions">
-        <a class="button primary" href="#estesiada">Conheça A Estesiada</a><a
+        <a class="button primary" href="/aesthesia/pt-BR/books/">Conheça A Estesiada</a><a
           class="button"
-          href="/aesthesia/">English canon</a
+          href="/aesthesia/">English</a
         >
       </div>
     </div>
@@ -51,7 +51,7 @@ const summaries = [book1, book2, book3, book4, book5] as any[];
               <p class="kicker">Livro {i + 1}</p>
               <h3>{item.titlePt ?? item.title ?? `Livro ${i + 1}`}</h3>
               <p>{item.summaryPt ?? item.summary ?? item.resumo}</p>
-              <a href={`/aesthesia/books/book-0${i + 1}/`}>Ler o cânone inglês →</a>
+              <a href={`/aesthesia/pt-BR/books/book-0${i + 1}/`}>Abrir o livro →</a>
             </>
           </article>
         ))

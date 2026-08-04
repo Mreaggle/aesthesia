@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import book1 from '../../../../translations/pt-BR/summaries/book-01.json';
+import book2 from '../../../../translations/pt-BR/summaries/book-02.json';
+import book3 from '../../../../translations/pt-BR/summaries/book-03.json';
+import book4 from '../../../../translations/pt-BR/summaries/book-04.json';
+import book5 from '../../../../translations/pt-BR/summaries/book-05.json';
+
+const summaries = [book1, book2, book3, book4, book5];
+const romans = ['I', 'II', 'III', 'IV', 'V'];
+---
+
+<BaseLayout
+  lang="pt-BR"
+  title="A Estesiada"
+  description="Os cinco primeiros livros sagrados da Tradição Estésica, apresentados em português brasileiro."
+>
+  <section class="hero" style="min-height:48vh">
+    <div class="hero-inner">
+      <p class="kicker">A epopeia fundamental</p>
+      <h1>A Estesiada</h1>
+      <p class="lede">
+        Cinco iluminações da matéria, da presença, da paixão, da discórdia e da concórdia viva.
+      </p>
+      <p>
+        Os resumos e instrumentos de leitura estão em português brasileiro. O texto integral
+        permanece no inglês canônico inicial.
+      </p>
+    </div>
+  </section>
+  <div class="shell grid">
+    {
+      summaries.map((book, index) => {
+        const slug = `0${index + 1}`;
+        return (
+          <article class="card">
+            <img
+              src={`/aesthesia/art/books/book-${slug}.webp`}
+              alt={`Capa iluminada do Livro ${romans[index]}, ${book.localizedTitle}`}
+            />
+            <p class="kicker">Livro {romans[index]}</p>
+            <h2>{book.localizedTitle}</h2>
+            <p>{book.summary}</p>
+            <a class="button" href={`/aesthesia/pt-BR/books/book-${slug}/`}>
+              Ler o Livro {romans[index]}
+            </a>
+          </article>
+        );
+      })
+    }
+  </div>
+</BaseLayout>

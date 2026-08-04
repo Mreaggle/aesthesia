@@ -1,8 +1,19 @@
-<div class="filters">
-  <label class="sr-only" for="catalog-search">Search</label>
-  <input id="catalog-search" type="search" placeholder="Search names, domains, symbols…" />
-  <label class="sr-only" for="domain-filter">Domain</label>
-  <select id="domain-filter"><option value="">All domains</option></select>
+---
+const { lang = 'en' } = Astro.props;
+const isPt = lang === 'pt-BR';
+---
+
+<div class="filters" data-search-lang={lang}>
+  <label class="sr-only" for="catalog-search">{isPt ? 'Buscar' : 'Search'}</label>
+  <input
+    id="catalog-search"
+    type="search"
+    placeholder={isPt ? 'Buscar nomes, domínios, símbolos…' : 'Search names, domains, symbols…'}
+  />
+  <label class="sr-only" for="domain-filter">{isPt ? 'Domínio' : 'Domain'}</label>
+  <select id="domain-filter"
+    ><option value="">{isPt ? 'Todos os domínios' : 'All domains'}</option></select
+  >
 </div>
 <p id="search-count" aria-live="polite"></p>
 <script>
@@ -10,6 +21,8 @@
   const search = document.querySelector<HTMLInputElement>('#catalog-search');
   const select = document.querySelector<HTMLSelectElement>('#domain-filter');
   const count = document.querySelector('#search-count');
+  const isPt =
+    document.querySelector('[data-search-lang]')?.getAttribute('data-search-lang') === 'pt-BR';
   const domains = [
     ...new Set(cards.map((card) => card.dataset.domain ?? '').filter(Boolean)),
   ].sort();
@@ -25,7 +38,8 @@
       card.hidden = !show;
       if (show) visible++;
     });
-    if (count) count.textContent = `${visible} entries shown`;
+    if (count)
+      count.textContent = isPt ? `${visible} entradas exibidas` : `${visible} entries shown`;
   };
   search?.addEventListener('input', apply);
   select?.addEventListener('change', apply);

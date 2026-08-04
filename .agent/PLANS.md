@@ -57,3 +57,21 @@ Publish the international home of Aesthesia: five complete books of _The Aesthes
 - 2026-08-04: Public CI completed successfully.
 - 2026-08-04: Enabled GitHub Pages through Actions; build and deployment completed successfully at `https://mreaggle.github.io/aesthesia/`.
 - 2026-08-04: Prepared the `The First Illumination` release from the verified final tree.
+
+## Localization Continuation
+
+- [x] Diagnose the PT-BR selector as a landing-only route with English global navigation.
+- [x] Make the shared layout locale-aware and preserve the equivalent route when switching languages.
+- [x] Add localized book index and reader routes while identifying the authoritative English text.
+- [x] Add complete PT-BR pantheon routes and translated entity metadata.
+- [x] Add localized routes for rites, chronology, gallery, glossary, messengers, about, and contributions.
+- [x] Extend translation validators and Playwright coverage.
+- [x] Re-run formatting, type checks, tests, build, and link audit.
+- [ ] Deploy the localization correction and verify the public routes.
+
+### Localization Verification
+
+- 2026-08-04: Added 75 localized routes, bringing the static build from 77 to 152 pages.
+- 2026-08-04: Verified 61 aligned PT-BR pantheon records, 12 localized rites, and 18 localized chronology events.
+- 2026-08-04: ESLint, Prettier, Astro check, all four unit tests, production build, and internal-link audit passed.
+- 2026-08-04: All six Playwright cases passed on desktop and mobile, including route-preserving language switching.

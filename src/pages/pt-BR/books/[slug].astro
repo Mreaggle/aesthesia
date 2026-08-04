@@ -1,0 +1,96 @@
+---
+import { marked } from 'marked';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ReadingTools from '../../../components/ReadingTools.astro';
+import { frontmatterValue, stripFrontmatter } from '../../../utils/content';
+import book1 from '../../../../translations/pt-BR/summaries/book-01.json';
+import book2 from '../../../../translations/pt-BR/summaries/book-02.json';
+import book3 from '../../../../translations/pt-BR/summaries/book-03.json';
+import book4 from '../../../../translations/pt-BR/summaries/book-04.json';
+import book5 from '../../../../translations/pt-BR/summaries/book-05.json';
+
+const summaries = [book1, book2, book3, book4, book5];
+
+export async function getStaticPaths() {
+  const files = import.meta.glob('../../../content/books/en/aesthesiad/book-*/**/*.{md,mdx}', {
+    query: '?raw',
+    import: 'default',
+    eager: true,
+  }) as Record<string, string>;
+  const grouped = new Map<string, string[]>();
+  for (const [path, source] of Object.entries(files)) {
+    const slug = path.match(/(book-\d+)/)?.[1];
+    if (!slug) continue;
+    grouped.set(slug, [...(grouped.get(slug) ?? []), source]);
+  }
+  return [...grouped.entries()].map(([slug, sources]) => ({
+    params: { slug },
+    props: { source: sources.join('\n\n'), slug },
+  }));
+}
+
+const { source, slug } = Astro.props as { source: string; slug: string };
+const index = Number(slug.replace('book-', '')) - 1;
+const summary = summaries[index];
+const canonicalTitle = frontmatterValue(source, 'title', slug.replace('-', ' '));
+const title = summary?.localizedTitle ?? canonicalTitle;
+const clean = stripFrontmatter(source);
+const headings = [...clean.matchAll(/^##\s+(.+)$/gm)].map((match) => {
+  const original = match[1] ?? '';
+  const localized = original
+    .replace(/^Prologue\b/, 'Prólogo')
+    .replace(/^Epilogue\b/, 'Epílogo')
+    .replace(/^Canto\b/, 'Canto');
+  return {
+    title: localized,
+    id: original
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/(^-|-$)/g, ''),
+  };
+});
+const html = await marked.parse(clean, { gfm: true });
+---
+
+<BaseLayout
+  lang="pt-BR"
+  title={`${title} — A Estesiada`}
+  description={summary?.summary ?? `Um livro sagrado de A Estesiada.`}
+>
+  <div class="shell reader-layout">
+    <aside class="reader-nav no-print">
+      <p class="kicker">Neste livro</p>
+      <ol>
+        {
+          headings.map((heading) => (
+            <li>
+              <a href={`#${heading.id}`}>{heading.title}</a>
+            </li>
+          ))
+        }
+      </ol>
+      <p><a href="/aesthesia/pt-BR/books/">Os cinco livros</a></p>
+    </aside>
+    <article>
+      <p class="kicker">A Estesiada · texto canônico em inglês</p>
+      <h1 style="font-size:clamp(2rem,6vw,4rem)">{title}</h1>
+      <p class="lede">{summary?.summary}</p>
+      <p><strong>Título canônico:</strong> <span lang="en">{canonicalTitle}</span></p>
+      <ReadingTools lang="pt-BR" />
+      <div class="reader" lang="en" data-book={slug} set:html={html} />
+    </article>
+  </div>
+  <script is:inline>
+    document.querySelectorAll('.reader h2').forEach((heading) => {
+      heading.id = heading.textContent
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/(^-|-$)/g, '');
+    });
+    const book = document.querySelector('[data-book]')?.dataset.book;
+    const save = () => book && localStorage.setItem(`aesthesia-progress-${book}`, String(scrollY));
+    addEventListener('scroll', save, { passive: true });
+    const saved = book && Number(localStorage.getItem(`aesthesia-progress-${book}`));
+    if (saved && location.hash === '') requestAnimationFrame(() => scrollTo(0, saved));
+  </script>
+</BaseLayout>

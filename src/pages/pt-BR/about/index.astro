@@ -1,0 +1,15 @@
+---
+import { marked } from 'marked';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import source from '../../../content/pages/pt-BR/sobre-aestesia.md?raw';
+import { stripFrontmatter } from '../../../utils/content';
+const html = marked.parse(stripFrontmatter(source));
+---
+
+<BaseLayout
+  lang="pt-BR"
+  title="Sobre a Estésia"
+  description="Introdução à Estésia, ao Estesismo e à Tradição Estésica viva."
+>
+  <article class="narrow reader section" set:html={html} />
+</BaseLayout>

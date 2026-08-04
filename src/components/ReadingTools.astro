@@ -1,7 +1,27 @@
-<div class="reading-tools filters no-print" aria-label="Reading controls">
-  <button class="button" id="font-down" type="button" aria-label="Decrease text size">A−</button>
-  <button class="button" id="font-up" type="button" aria-label="Increase text size">A+</button>
-  <button class="button" type="button" onclick="window.print()">Print / export PDF</button>
+---
+const { lang = 'en' } = Astro.props;
+const isPt = lang === 'pt-BR';
+---
+
+<div
+  class="reading-tools filters no-print"
+  aria-label={isPt ? 'Controles de leitura' : 'Reading controls'}
+>
+  <button
+    class="button"
+    id="font-down"
+    type="button"
+    aria-label={isPt ? 'Diminuir tamanho do texto' : 'Decrease text size'}>A−</button
+  >
+  <button
+    class="button"
+    id="font-up"
+    type="button"
+    aria-label={isPt ? 'Aumentar tamanho do texto' : 'Increase text size'}>A+</button
+  >
+  <button class="button" type="button" onclick="window.print()"
+    >{isPt ? 'Imprimir / exportar PDF' : 'Print / export PDF'}</button
+  >
 </div>
 <script>
   const root = document.documentElement;

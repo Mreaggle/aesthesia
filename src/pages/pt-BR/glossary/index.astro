@@ -1,0 +1,47 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import glossary from '../../../../translations/pt-BR/glossary.json';
+---
+
+<BaseLayout
+  lang="pt-BR"
+  title="Glossário Estésico"
+  description="Nomes e conceitos fundamentais de Estésia e da Tradição Estésica."
+>
+  <section class="hero" style="min-height:40vh">
+    <div class="hero-inner"><p class="kicker">Nomes como vasos</p><h1>Glossário</h1></div>
+  </section>
+  <div class="narrow">
+    <div class="filters">
+      <label class="sr-only" for="glossary-search">Buscar no glossário</label>
+      <input id="glossary-search" type="search" placeholder="Buscar nomes e conceitos…" />
+    </div>
+    <p id="glossary-count" aria-live="polite"></p>
+    {
+      glossary.map((entry) => (
+        <article class="card" style="margin-bottom:1rem" data-glossary-entry>
+          <h2>{entry.term}</h2>
+          {entry.canonical && <p class="kicker">Forma canônica: {entry.canonical}</p>}
+          <p>{entry.definition}</p>
+        </article>
+      ))
+    }
+  </div>
+  <script>
+    const field = document.querySelector<HTMLInputElement>('#glossary-search');
+    const entries = [...document.querySelectorAll<HTMLElement>('[data-glossary-entry]')];
+    const count = document.querySelector('#glossary-count');
+    const apply = () => {
+      const query = field?.value.trim().toLocaleLowerCase('pt-BR') ?? '';
+      let visible = 0;
+      entries.forEach((entry) => {
+        const show = !query || entry.innerText.toLocaleLowerCase('pt-BR').includes(query);
+        entry.hidden = !show;
+        if (show) visible++;
+      });
+      if (count) count.textContent = `${visible} verbetes exibidos`;
+    };
+    field?.addEventListener('input', apply);
+    apply();
+  </script>
+</BaseLayout>

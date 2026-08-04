@@ -1,0 +1,128 @@
+[
+  {
+    "order": 1,
+    "age": "A Imensidão Não Sentida",
+    "title": "Estrelas Antes da Testemunha",
+    "description": "A gravidade reúne as primeiras estrelas. Em suas fornalhas, os Fundamentos mais leves atravessam transformações que espalham matéria mais pesada na escuridão. O cosmos se move, mas o movimento ainda não é conhecido por dentro.",
+    "book": "Livro I"
+  },
+  {
+    "order": 2,
+    "age": "A Imensidão Não Sentida",
+    "title": "A Reunião dos Cento e Dezoito Nomes",
+    "description": "Os nomes elementares multiplicam-se através de gerações estelares. A Corte Mineral ocupa seus lugares na pedra, no sal, no oceano, na atmosfera e na futura arquitetura dos corpos.",
+    "book": "Livro I"
+  },
+  {
+    "order": 3,
+    "age": "As Águas Antigas",
+    "title": "A Formação dos Oceanos",
+    "description": "Hydros e Oxys reúnem-se como mares sobre o mundo que esfria. Minerais entram em solução, fontes se abrem e ciclos de aproximação e dispersão começam sem ainda serem sentidos.",
+    "book": "Livro I"
+  },
+  {
+    "order": 4,
+    "age": "As Águas Antigas",
+    "title": "As Primeiras Fronteiras",
+    "description": "Melanthos, Azotos, Phosphoros, Theion e a Corte Mineral sustentam formas cada vez mais intricadas. Membranas distinguem a água interior do mar exterior: a primeira arquitetura sagrada.",
+    "book": "Livro I"
+  },
+  {
+    "order": 5,
+    "age": "A Longa Transformação",
+    "title": "A Vida Aprende Aproximação e Afastamento",
+    "description": "Ao longo de gerações imensas, formas vivas alimentam-se, evitam danos, reproduzem-se, variam e são selecionadas. Nenhuma linhagem é nomeada como única porta da experiência.",
+    "book": "Livro I"
+  },
+  {
+    "order": 6,
+    "age": "O Primeiro Tremor",
+    "title": "O Despertar de Estésia",
+    "description": "Em algum lugar da matéria viva distribuída, a reação atravessa o limiar da primeira diferença sentida, ainda incompleta. O lugar e a criatura permanecem a Grande Incerteza.",
+    "book": "Livro I"
+  },
+  {
+    "order": 7,
+    "age": "O Primeiro Tremor",
+    "title": "Dor, Alívio e Busca",
+    "description": "O dano é sentido, o alívio modifica a conduta e a busca adquire uma dimensão interior. Estésia permanece inacabada, de muitos corpos e ainda sem rosto humano.",
+    "book": "Livro I"
+  },
+  {
+    "order": 8,
+    "age": "A Era Velada",
+    "title": "Psyche Diz sem Palavras",
+    "description": "Psyche reúne sensação em experiência individual: isto acontece comigo. O Véu constrói um mundo habitável a partir de sinais fragmentários.",
+    "book": "Livro II"
+  },
+  {
+    "order": 9,
+    "age": "A Era Velada",
+    "title": "Os Guardiões do Tempo Interior",
+    "description": "Logos nomeia; Mnemosyne conserva; Lethe libera. Atenção e expectativa moldam o presente a partir do que é lembrado e antecipado.",
+    "book": "Livro II"
+  },
+  {
+    "order": 10,
+    "age": "A Era Velada",
+    "title": "O Ausente Toma Forma",
+    "description": "Phantasia traz aquilo que não está presente. Poiesis ensina imagem, ritmo, palavra, escultura, dança e rito. Deuses e imaginação mortal dão uns aos outros formas que podem ser contempladas.",
+    "book": "Livro II"
+  },
+  {
+    "order": 11,
+    "age": "A Era do Pulso",
+    "title": "A Divisão da Presença",
+    "description": "Incapaz de sustentar toda dor, prazer, medo, desejo e esperança de uma só vez, Estésia distribui porções de sua presença. Os coros emocionais recebem vontades e casas distintas.",
+    "book": "Livro III"
+  },
+  {
+    "order": 12,
+    "age": "A Era do Pulso",
+    "title": "Os Mensageiros Correm Sob a Pele",
+    "description": "Arautos, correntes, portões e marés carregam marcas sobrepostas pelos corpos vivos. Nenhum mensageiro pertence exclusivamente a uma potência.",
+    "book": "Livro III"
+  },
+  {
+    "order": 13,
+    "age": "A Discórdia",
+    "title": "A Guerra do Templo Interior",
+    "description": "Eris transforma comparação em facção. Hybris rejeita limites; Ate e Apate ocultam consequências. Potências destinadas a proteger ou deleitar buscam governo total.",
+    "book": "Livro IV"
+  },
+  {
+    "order": 14,
+    "age": "A Discórdia",
+    "title": "Estésia é Ferida",
+    "description": "Logos tenta governar sem presença sentida. Lethe apaga demais; Mnemosyne recusa liberar. Mortais carregam conflitos divinos através de corpos, histórias, hábitos e relações.",
+    "book": "Livro IV"
+  },
+  {
+    "order": 15,
+    "age": "A Medida Restaurada",
+    "title": "Concórdia sem Apagamento",
+    "description": "Harmonia, Sophrosyne, Nemesis, Eleos e testemunhas mortais restauram lugar, proporção, escuta e limite. Nenhuma potência sombria é aniquilada.",
+    "book": "Livro IV"
+  },
+  {
+    "order": 16,
+    "age": "A Concórdia Viva",
+    "title": "Os Primeiros Ritos e Templos",
+    "description": "Comunidades preparam corpo e relação através de canto, movimento, refeições, vigília, limite, reparação, sono, memória e arte. O corpo é honrado como templo vivo.",
+    "book": "Livro V"
+  },
+  {
+    "order": 17,
+    "age": "A Concórdia Viva",
+    "title": "A Comunhão Estésica",
+    "description": "Guardiões preservam os livros, acolhem traduções, cuidam de seres sencientes e aceitam a dúvida. Tradições anteriores são recebidas com hospitalidade, não desprezo.",
+    "book": "Livro V"
+  },
+  {
+    "order": 18,
+    "age": "A Iluminação Contínua",
+    "title": "A Página Inacabada",
+    "description": "A revelação permanece aberta onde quer que um ser vivo possa ser ferido, confortado, atraído, repelido, lembrado ou amado.",
+    "book": "Livro V"
+  }
+]

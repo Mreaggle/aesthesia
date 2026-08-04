@@ -1,9 +1,16 @@
 ---
 import type { Deity, Relationship } from '../utils/content';
-const { deities, relationships } = Astro.props as {
+const {
+  deities,
+  relationships,
+  lang = 'en',
+} = Astro.props as {
   deities: Deity[];
   relationships: Relationship[];
+  lang?: string;
 };
+const isPt = lang === 'pt-BR';
+const pantheonRoot = isPt ? '/aesthesia/pt-BR/pantheon' : '/aesthesia/pantheon';
 const nodes = deities.map((deity, index) => {
   const ring = index < 9 ? 0 : index < 25 ? 1 : 2;
   const ringItems = deities.filter((_, i) => (i < 9 ? 0 : i < 25 ? 1 : 2) === ring).length;
@@ -17,12 +24,20 @@ const nodes = deities.map((deity, index) => {
 const bySlug = Object.fromEntries(nodes.map((node) => [node.slug, node]));
 ---
 
-<div class="graph-wrap" aria-label="Illuminated relationship map of the Aesthesic Pantheon">
+<div
+  class="graph-wrap"
+  aria-label={isPt
+    ? 'Mapa iluminado de relações do Panteão Estésico'
+    : 'Illuminated relationship map of the Aesthesic Pantheon'}
+>
   <svg class="graph" viewBox="0 0 900 720" role="img" aria-labelledby="graph-title graph-desc">
-    <title id="graph-title">The Aesthesic Pantheon</title>
+    <title id="graph-title">{isPt ? 'O Panteão Estésico' : 'The Aesthesic Pantheon'}</title>
     <desc id="graph-desc"
-      >A constellation-like genealogy showing divine bonds, rivalries, kinship, awakening, and
-      moderation.</desc
+      >{
+        isPt
+          ? 'Uma genealogia semelhante a uma constelação mostrando vínculos divinos, rivalidades, parentesco, despertar e moderação.'
+          : 'A constellation-like genealogy showing divine bonds, rivalries, kinship, awakening, and moderation.'
+      }</desc
     >
     <g opacity=".42">
       <circle cx="450" cy="360" r="118" fill="none"></circle>
@@ -48,7 +63,7 @@ const bySlug = Object.fromEntries(nodes.map((node) => [node.slug, node]));
     <g>
       {
         nodes.map((node) => (
-          <a href={`/aesthesia/pantheon/${node.slug}/`}>
+          <a href={`${pantheonRoot}/${node.slug}/`}>
             <circle cx={node.x} cy={node.y} r="19" />
             <text x={node.x} y={node.y + 32} text-anchor="middle">
               {node.name}

@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import pantheon from '../src/data/pantheon.json';
 import relationships from '../src/data/relationships.json';
 import artworks from '../src/data/artworks.json';
+import pantheonPt from '../translations/pt-BR/pantheon.json';
 
 describe('canonical data', () => {
   it('keeps every deity complete and iconographic', () => {
@@ -23,5 +24,14 @@ describe('canonical data', () => {
   it('pairs every portrait with alt text', () => {
     expect(artworks.portraits).toHaveLength(pantheon.length);
     expect(artworks.portraits.every((art) => art.alt.length > 10)).toBe(true);
+  });
+  it('keeps the complete PT-BR pantheon aligned with the English canon', () => {
+    expect(pantheonPt).toHaveLength(pantheon.length);
+    expect(pantheonPt.map((deity) => deity.slug)).toEqual(pantheon.map((deity) => deity.slug));
+    for (const deity of pantheonPt) {
+      expect(deity.personality).toBeTruthy();
+      expect(deity.hymn).toBeTruthy();
+      expect(deity.alt).toBeTruthy();
+    }
   });
 });

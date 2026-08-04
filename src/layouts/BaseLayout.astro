@@ -13,7 +13,47 @@ const {
   lang = 'en',
   image = '/aesthesia/art/scenes/aesthesiad-cover.webp',
 } = Astro.props;
+const isPt = lang === 'pt-BR';
+const localeRoot = isPt ? '/aesthesia/pt-BR' : '/aesthesia';
+const localized = (path = '/') => `${localeRoot}${path}`;
+const counterpart = isPt
+  ? Astro.url.pathname.replace('/aesthesia/pt-BR', '/aesthesia')
+  : Astro.url.pathname.replace('/aesthesia', '/aesthesia/pt-BR');
 const canonical = new URL(Astro.url.pathname, Astro.site);
+const alternate = new URL(counterpart, Astro.site);
+const labels = isPt
+  ? {
+      skip: 'Pular para o conteúdo sagrado',
+      navigation: 'Navegação principal',
+      brand: 'Estésia',
+      books: 'A Estesiada',
+      pantheon: 'Panteão',
+      rites: 'Ritos',
+      chronology: 'Cronologia',
+      gallery: 'Galeria',
+      glossary: 'Glossário',
+      language: 'English',
+      theme: 'Alternar modo noturno',
+      record: 'O registro vivo da Comunhão Estésica · cânone inicial em inglês',
+      about: 'Sobre',
+      contribute: 'Preservação e contribuições',
+    }
+  : {
+      skip: 'Skip to sacred text',
+      navigation: 'Primary navigation',
+      brand: 'Aesthesia',
+      books: 'The Aesthesiad',
+      pantheon: 'Pantheon',
+      rites: 'Rites',
+      chronology: 'Chronology',
+      gallery: 'Gallery',
+      glossary: 'Glossary',
+      language: 'Português brasileiro',
+      theme: 'Toggle night mode',
+      record: 'The living record of the Aesthesic Communion · English canon',
+      about: 'About',
+      contribute: 'Preservation & contributions',
+    };
 ---
 
 <!doctype html>
@@ -30,6 +70,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:url" content={canonical} />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang={isPt ? 'en' : 'pt-BR'} href={alternate} />
     <link rel="icon" href="/aesthesia/favicon.svg" />
     <link rel="manifest" href="/aesthesia/manifest.webmanifest" />
     <link rel="alternate" type="application/rss+xml" title="Aesthesia" href="/aesthesia/rss.xml" />
@@ -42,30 +83,30 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     </script>
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to sacred text</a>
+    <a class="skip-link" href="#main">{labels.skip}</a>
     <div class="progress" aria-hidden="true"></div>
     <header class="site-header">
-      <nav class="nav" aria-label="Primary navigation">
-        <a class="brand" href="/aesthesia/">
+      <nav class="nav" aria-label={labels.navigation}>
+        <a class="brand" href={localized('/')}>
           <span class="brand-mark" aria-hidden="true">◉</span>
-          <span>Aesthesia</span>
+          <span>{labels.brand}</span>
         </a>
         <div class="nav-links">
-          <a href="/aesthesia/books/">The Aesthesiad</a>
-          <a href="/aesthesia/pantheon/">Pantheon</a>
-          <a href="/aesthesia/rites/">Rites</a>
-          <a href="/aesthesia/chronology/">Chronology</a>
-          <a href="/aesthesia/gallery/">Gallery</a>
-          <a href="/aesthesia/glossary/">Glossary</a>
+          <a href={localized('/books/')}>{labels.books}</a>
+          <a href={localized('/pantheon/')}>{labels.pantheon}</a>
+          <a href={localized('/rites/')}>{labels.rites}</a>
+          <a href={localized('/chronology/')}>{labels.chronology}</a>
+          <a href={localized('/gallery/')}>{labels.gallery}</a>
+          <a href={localized('/glossary/')}>{labels.glossary}</a>
         </div>
         <div class="tools">
           <a
             class="icon-button"
-            href="/aesthesia/pt-BR/"
-            lang="pt-BR"
-            aria-label="Português brasileiro">PT</a
+            href={counterpart}
+            lang={isPt ? 'en' : 'pt-BR'}
+            aria-label={labels.language}>{isPt ? 'EN' : 'PT'}</a
           >
-          <button class="icon-button" id="theme-toggle" type="button" aria-label="Toggle night mode"
+          <button class="icon-button" id="theme-toggle" type="button" aria-label={labels.theme}
             >☾</button
           >
         </div>
@@ -73,10 +114,10 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     </header>
     <main id="main"><slot /></main>
     <footer class="site-footer">
-      <p>The living record of the Aesthesic Communion · English canon</p>
+      <p>{labels.record}</p>
       <p>
-        <a href="/aesthesia/about/">About</a> · <a href="/aesthesia/contribute/"
-          >Preservation & contributions</a
+        <a href={localized('/about/')}>{labels.about}</a> · <a href={localized('/contribute/')}
+          >{labels.contribute}</a
         >
       </p>
     </footer>

@@ -1,0 +1,36 @@
+---
+import { marked } from 'marked';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import source from '../../../content/pages/pt-BR/canone-e-preservacao.md?raw';
+import { stripFrontmatter } from '../../../utils/content';
+const html = marked.parse(stripFrontmatter(source));
+---
+
+<BaseLayout
+  lang="pt-BR"
+  title="Cânone, Preservação e Contribuição"
+  description="Como a Comunhão Estésica preserva texto, tradução, acessibilidade, arte e relações canônicas."
+>
+  <article class="narrow reader section">
+    <div set:html={html} />
+    <hr />
+    <h2>Como contribuir</h2>
+    <p>
+      Contribuições são bem-vindas quando fortalecem a consistência textual, as traduções, a
+      acessibilidade, a correção, a arte e a manutenção do arquivo vivo.
+    </p>
+    <p>
+      Antes de propor uma alteração, consulte as orientações do repositório. Mudanças no cânone, na
+      genealogia ou nas relações das divindades exigem justificativa clara e atualização dos
+      registros estruturados correspondentes.
+    </p>
+    <div class="actions">
+      <a
+        class="button primary"
+        href="https://github.com/Mreaggle/aesthesia/blob/main/CONTRIBUTING.md"
+        >Ler o guia de contribuição</a
+      >
+      <a class="button" href="https://github.com/Mreaggle/aesthesia/issues">Relatar um problema</a>
+    </div>
+  </article>
+</BaseLayout>

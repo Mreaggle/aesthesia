@@ -1,0 +1,21 @@
+---
+import { marked } from 'marked';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import source from '../../../content/pages/pt-BR/mensageiros-sob-a-pele.md?raw';
+import { stripFrontmatter } from '../../../utils/content';
+const html = marked.parse(stripFrontmatter(source));
+---
+
+<BaseLayout
+  lang="pt-BR"
+  title="Os Mensageiros Sob a Pele"
+  description="Correntes e porteiros sagrados pelos quais as potências deixam marcas sobrepostas nos corpos vivos."
+>
+  <section class="hero" style="min-height:40vh">
+    <div class="hero-inner">
+      <p class="kicker">Arautos · Correntes · Portões</p>
+      <h1>Os Mensageiros Sob a Pele</h1>
+    </div>
+  </section>
+  <article class="narrow reader" set:html={html} />
+</BaseLayout>
