@@ -42,6 +42,8 @@ const pantheon = z
   .parse(JSON.parse(readFileSync(new URL('../src/data/pantheon.json', import.meta.url), 'utf8')));
 const slugs = pantheon.map((entry) => entry.slug);
 if (new Set(slugs).size !== slugs.length) throw new Error('Duplicate deity slugs found.');
+if (pantheon.find((entry) => entry.slug === 'anthrax')?.name !== 'Anthrax')
+  throw new Error('The carbon Foundation must use the canonical name and slug Anthrax.');
 const missingRelated = pantheon.flatMap((entry) =>
   entry.related.filter((slug) => !slugs.includes(slug)),
 );

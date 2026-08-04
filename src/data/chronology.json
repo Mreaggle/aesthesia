@@ -5,7 +5,7 @@
     "title": "Stars Before Witness",
     "description": "Gravity gathers the first stars. In their furnaces the lighter Foundations enter transformations that scatter heavier matter into the dark. The cosmos moves, but movement is not yet known from within.",
     "books": ["I"],
-    "entities": ["hydros", "melanthos", "azotos", "oxys", "phosphoros", "theion"]
+    "entities": ["hydros", "anthrax", "azotos", "oxys", "phosphoros", "theion"]
   },
   {
     "order": 2,
@@ -13,7 +13,7 @@
     "title": "The Gathering of the Hundred and Eighteen Names",
     "description": "Elemental names multiply through stellar generations. The Mineral Court takes its places in stone, salt, ocean, atmosphere, and the future architecture of bodies.",
     "books": ["I"],
-    "entities": ["melanthos"]
+    "entities": ["anthrax"]
   },
   {
     "order": 3,
@@ -27,9 +27,9 @@
     "order": 4,
     "age": "The Ancient Waters",
     "title": "The First Boundaries",
-    "description": "Melanthos, Azotos, Phosphoros, Theion, and the Mineral Court sustain increasingly intricate forms. Membranes distinguish inner water from outer sea: the earliest sacred architecture.",
+    "description": "Anthrax, Azotos, Phosphoros, Theion, and the Mineral Court sustain increasingly intricate forms. Membranes distinguish inner water from outer sea: the earliest sacred architecture.",
     "books": ["I"],
-    "entities": ["melanthos", "azotos", "phosphoros", "theion"]
+    "entities": ["anthrax", "azotos", "phosphoros", "theion"]
   },
   {
     "order": 5,

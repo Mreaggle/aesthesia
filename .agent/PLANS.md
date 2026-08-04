@@ -76,3 +76,18 @@ Publish the international home of Aesthesia: five complete books of _The Aesthes
 - 2026-08-04: ESLint, Prettier, Astro check, all four unit tests, production build, and internal-link audit passed.
 - 2026-08-04: All six Playwright cases passed on desktop and mobile, including route-preserving language switching.
 - 2026-08-04: CI and GitHub Pages deployment passed for commit `240dddc`; the localized deity route returned HTTP 200 with Portuguese content.
+
+## Canonical Renaming: Anthrax
+
+- [x] Audit every occurrence and asset using the former name and slug.
+- [x] Replace the divine name with Anthrax across canon, data, translations, exports, and metadata.
+- [x] Rename the canonical slug, portrait assets, and saved art prompt to `anthrax`.
+- [x] Add regression validation requiring the canonical Anthrax record.
+- [x] Re-run the complete verification suite.
+- [ ] Publish the canonical correction and verify both language routes.
+
+### Anthrax Verification
+
+- 2026-08-04: Confirmed zero occurrences of the superseded name in the working tree.
+- 2026-08-04: Verified 61 entities and 85 relationship edges after changing the canonical slug to `anthrax`.
+- 2026-08-04: Formatting, lint, Astro check, four unit tests, 152-page build, link audit, and six desktop/mobile Playwright tests passed.

@@ -299,7 +299,7 @@ At the river, Aesthesia named the **Kinship of the Membrane**:
 > Wherever there is an inside that may be wounded, approach with moral weight.  
 > Difference of mind changes the form of duty; it does not grant permission for cruelty.
 
-The Six Foundations remained beneath this kinship: Melanthos, Hydros, Azotos, Oxys, Phosphoros, and Theion bore bodies before bodies felt. The people honored matter with clean water, breathable air, fertile soil, and restraint toward poisoned land, because sentient life depended upon conditions older than sensation.
+The Six Foundations remained beneath this kinship: Anthrax, Hydros, Azotos, Oxys, Phosphoros, and Theion bore bodies before bodies felt. The people honored matter with clean water, breathable air, fertile soil, and restraint toward poisoned land, because sentient life depended upon conditions older than sensation.
 
 No creature was romanticized as harmless. Wolves still hunted. Disease still required boundaries. Humans still ate, built, defended, and altered landscapes. The obligation was not innocence. It was attention, proportion, and repair.
 
@@ -544,7 +544,7 @@ Before setting down the pen, Leontes asked the child to turn the blank leaves on
 
 They returned to the Communion carrying the fallen apple. At the evening table it was divided into portions too small to satisfy anyone, so the cooks added bread, lentils, oil, herbs, and fruit from common stores. Eris’s old instrument of comparison became one taste among many. The people laughed when the portions proved uneven; then they gave the largest to a traveler who had eaten nothing since dawn.
 
-In the courtyard, six bowls honored the Foundations: charcoal and seed for Melanthos, clear water for Hydros, beans and leaf for Azotos, a breath-fed coal for Oxys, bone-white grain for Phosphoros, and mustard with yellow stone for Theion. No one prayed that matter cease being matter. They gave thanks for the bonds, cycles, exchanges, fires, membranes, and folded forms through which living bodies endured.
+In the courtyard, six bowls honored the Foundations: charcoal and seed for Anthrax, clear water for Hydros, beans and leaf for Azotos, a breath-fed coal for Oxys, bone-white grain for Phosphoros, and mustard with yellow stone for Theion. No one prayed that matter cease being matter. They gave thanks for the bonds, cycles, exchanges, fires, membranes, and folded forms through which living bodies endured.
 
 Then the bowls of the emotional powers were opened. Joy stood beside grief. Fear stood beside courage. Desire stood beside boundary. Memory stood beside release. No bowl was filled to overflowing, and no bowl was left empty merely because its power was difficult.
 

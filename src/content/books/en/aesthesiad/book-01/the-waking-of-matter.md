@@ -6,7 +6,7 @@ description: "The first book of The Aesthesiad, recounting how sensation awakene
 summary: "Before any creature could name sea, star, wound, or shelter, the cosmos moved without an inward witness. Through stars, elements, oceans, membranes, hunger, danger, selection, and countless changing lives, the first uncertain tremor of experience arose. Aesthesia awakened not as a sovereign outside nature but as a presence distributed through living bodies, incomplete in each and continuous through none. Her first pain, relief, seeking, and distinction between self and world became the four roots of sentient life. Much later, human beings offered her a face, a veil, and names, while the identity of the first creature to feel remained the First Mystery."
 characters:
   - Aesthesia
-  - Melanthos
+  - Anthrax
   - Hydros
   - Azotos
   - Oxys
@@ -34,7 +34,7 @@ keywords:
   - First Mystery
 relationsRevealed:
   - "The Six Foundations precede Aesthesia and furnish the material grammar of living bodies."
-  - "Melanthos, Hydros, Azotos, Oxys, Phosphoros, and Theion are kindred builders, none sufficient for life alone."
+  - "Anthrax, Hydros, Azotos, Oxys, Phosphoros, and Theion are kindred builders, none sufficient for life alone."
   - "Aesthesia awakens within living matter rather than creating it."
   - "Every sentient creature bears a finite presence of Aesthesia."
   - "The membrane is the first sacred boundary between world and being."
@@ -52,7 +52,7 @@ The cosmos was not empty. It was prodigal beyond measure. Fields folded and brok
 
 Among the letters carried from star and ancient cloud, six became the chief foundations of the living body. They preceded every inward witness. They did not feel, though feeling would be unable to arise without their bonds. The oldest elemental hymn gives them forms so their cooperation may be remembered.
 
-Melanthos came dark-handed from the stellar furnace. He was Carbon, the Many-Bonded, bearer of branching frames. Four roads opened from each of his small houses, and by their joining he made chains, rings, folds, oils, sugars, and backbones upon which astonishing differences could be hung. He was neither life nor sensation. He was the hospitable architecture through which living complexity could endure.
+Anthrax came dark-handed from the stellar furnace. He was Carbon, the Many-Bonded, bearer of branching frames. Four roads opened from each of his small houses, and by their joining he made chains, rings, folds, oils, sugars, and backbones upon which astonishing differences could be hung. He was neither life nor sensation. He was the hospitable architecture through which living complexity could endure.
 
 Hydros was older in abundance, Hydrogen of the First Clouds, lightest wanderer and keeper of gradients. He entered water beside Oxys, traveled in acids, crossed boundaries by guarded ways, and gave the turning force by which cells would later perform their work. In stars he fed the long brightness; in bodies he moved through intimate exchanges.
 
@@ -66,7 +66,7 @@ Theion, Sulfur of the Deep Fires, rose yellow-gold from vents and stone. She fas
 
 The singers portray the Six standing upon the cooling world, though no feet then stood and no council spoke.
 
-Melanthos said, “I can build a thousand chambers, but I cannot make them flow.”
+Anthrax said, “I can build a thousand chambers, but I cannot make them flow.”
 
 Hydros answered, “I can bear and drive, but without form I scatter.”
 
@@ -82,7 +82,7 @@ Then they joined without becoming one. No Foundation ruled the others. Their pro
 
 The Litany of the Six Foundations is therefore sung before the name of Aesthesia in rites of origin:
 
-> Melanthos, give the branching frame.  
+> Anthrax, give the branching frame.\
 > Hydros, bear the current and the change.  
 > Azotos, enter the living letters.  
 > Oxys, open the guarded fire.  

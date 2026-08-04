@@ -7,6 +7,7 @@ import pantheonPt from '../translations/pt-BR/pantheon.json';
 describe('canonical data', () => {
   it('keeps every deity complete and iconographic', () => {
     expect(pantheon.length).toBeGreaterThanOrEqual(61);
+    expect(pantheon.find((deity) => deity.slug === 'anthrax')?.name).toBe('Anthrax');
     for (const deity of pantheon) {
       expect(deity.domain).toBeTruthy();
       expect(deity.symbols.length).toBeGreaterThan(0);

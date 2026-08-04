@@ -534,17 +534,17 @@ The first was black and warm. The second held a hollow in which water gathered. 
 
 Logos knelt and read the nearly effaced names:
 
-“Melanthos. Hydros. Azotos. Oxys. Phosphoros. Theion.”
+“Anthrax. Hydros. Azotos. Oxys. Phosphoros. Theion.”
 
 Aesthesia touched each stone. “They preceded my awakening. Do not say that because I feel through matter, feeling made matter. Before my first tremor, the Six Foundations labored without witness.”
 
-Melanthos was the ancient carbon-dark bearer, capable of joining itself into long and intricate forms. Hydros was hydrogen, light and abundant, carried in stars and waters. Azotos was nitrogen, keeper of quiet air and necessary bonds. Oxys was oxygen, quickener of breath and flame, giver and taker according to place. Phosphoros was phosphorus, lantern within inheritance and energy’s transfer. Theion was sulfur, yellow keeper of bridges in living form and deep transformation.
+Anthrax was the ancient carbon-dark bearer, capable of joining itself into long and intricate forms. Hydros was hydrogen, light and abundant, carried in stars and waters. Azotos was nitrogen, keeper of quiet air and necessary bonds. Oxys was oxygen, quickener of breath and flame, giver and taker according to place. Phosphoros was phosphorus, lantern within inheritance and energy’s transfer. Theion was sulfur, yellow keeper of bridges in living form and deep transformation.
 
 They were not children of Aesthesia. Nor were they rulers issuing decrees from outside the cosmos. They were the elder material conditions whose relations helped living complexity arise. In the First Book their names had been hidden within stars, seas, vents, membranes, and the patient trial of generations. Now their stones reminded the inner temple that emotion had ancestry in matter without being made trivial by ancestry.
 
 “Did they intend us?” Leontes asked.
 
-Hydros offered only a drop. Oxys brightened the lamp. Melanthos held the black line of a branching design. No voice promised intention.
+Hydros offered only a drop. Oxys brightened the lamp. Anthrax held the black line of a branching design. No voice promised intention.
 
 “Then are they deaf?” Mara asked.
 
@@ -556,7 +556,7 @@ Hybris leaned over his shoulder. “A hierarchy. Then the higher may despise the
 
 Logos shook his head. “Dependence is not disgrace. The hymn cannot be sung without breath, yet breath is not the meaning of every hymn. The vessel depends upon clay, but clay does not dictate what hands shall offer in it.”
 
-Poiesis proposed that each foundation stone receive a border. She carved black vines for Melanthos, waves for Hydros, wind-reeds for Azotos, red leaves for Oxys, pale stars for Phosphoros, and yellow mineral flowers for Theion. She placed no human faces upon them.
+Poiesis proposed that each foundation stone receive a border. She carved black vines for Anthrax, waves for Hydros, wind-reeds for Azotos, red leaves for Oxys, pale stars for Phosphoros, and yellow mineral flowers for Theion. She placed no human faces upon them.
 
 The people then examined the temple’s repairs in the light of the foundations. Food, rest, breath, shelter, bodily safety, and material access were not lesser concerns beneath spiritual conflict. A community could not preach measure while hoarding bread, command quiet where danger remained, praise resilience while refusing aid, or call another’s exhaustion a defect of devotion. The physical roads shaped which powers could arrive and how fiercely.
 

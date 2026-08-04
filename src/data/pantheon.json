@@ -1998,8 +1998,8 @@
     "alt": "Many-faced Mania spins beneath a rotating crown with twin torches as a bat crosses a broken circle."
   },
   {
-    "slug": "melanthos",
-    "name": "Melanthos",
+    "slug": "anthrax",
+    "name": "Anthrax",
     "pronunciation": "meh-LAN-thoss",
     "chorus": "The Six Foundations",
     "epithets": ["Black-Boned Foundation", "Keeper of Living Chains"],
@@ -2024,13 +2024,13 @@
     "bodilyManifestations": ["organic structure", "metabolic exchange", "tissue form"],
     "socialManifestations": ["hearth charcoal", "ink", "worked materials"],
     "hymn": "Black-Boned Elder, hold the branching road on which living form may travel.",
-    "invocation": "Melanthos, foundation of many bonds, lend form without imprisonment.",
-    "primaryMyth": "Before any being feels, Melanthos learns innumerable bonds and offers dark scaffolds to the waters where life will assemble.",
+    "invocation": "Anthrax, foundation of many bonds, lend form without imprisonment.",
+    "primaryMyth": "Before any being feels, Anthrax learns innumerable bonds and offers dark scaffolds to the waters where life will assemble.",
     "books": ["I"],
     "visualDescription": "Ancient black-robed foundation with branching molecular chains, diamond, charcoal, beetle, and fern.",
     "related": ["hydros", "azotos", "oxys", "phosphoros", "theion", "aesthesia"],
-    "image": "/art/deities/melanthos.webp",
-    "alt": "Melanthos sits in black and gold as branching chains join charcoal, diamond, beetle, and ancient fern."
+    "image": "/art/deities/anthrax.webp",
+    "alt": "Anthrax sits in black and gold as branching chains join charcoal, diamond, beetle, and ancient fern."
   },
   {
     "slug": "hydros",
@@ -2054,7 +2054,7 @@
     "colors": ["white", "pale blue", "star gold"],
     "element": "hydrogen",
     "family": ["One of the Six Foundations."],
-    "allies": ["Oxys", "Melanthos"],
+    "allies": ["Oxys", "Anthrax"],
     "rivals": ["none"],
     "bodilyManifestations": ["water balance", "energy transfer", "chemical gradients"],
     "socialManifestations": ["water vessels", "stellar contemplation", "purifying flame"],
@@ -2063,7 +2063,7 @@
     "primaryMyth": "Hydros leaves the first stars inside heavier gifts and reunites with Oxys as the oceans gather.",
     "books": ["I"],
     "visualDescription": "Luminous Hydros moving from newborn stars into ocean streams with silver fish and water moss.",
-    "related": ["oxys", "melanthos", "aesthesia"],
+    "related": ["oxys", "anthrax", "aesthesia"],
     "image": "/art/deities/hydros.webp",
     "alt": "Hydros pours pale stellar light into joining ocean streams while silver fish move below."
   },
@@ -2089,7 +2089,7 @@
     "colors": ["air blue", "green", "umber"],
     "element": "nitrogen",
     "family": ["One of the Six Foundations."],
-    "allies": ["Melanthos", "Hydros", "Phosphoros"],
+    "allies": ["Anthrax", "Hydros", "Phosphoros"],
     "rivals": ["none"],
     "bodilyManifestations": ["amino structures", "inherited material", "growth"],
     "socialManifestations": ["fertile fields", "seed keeping", "breath-aware rites"],
@@ -2098,7 +2098,7 @@
     "primaryMyth": "Azotos keeps his abundance sealed until humble root and microbe open the gate between air and living soil.",
     "books": ["I"],
     "visualDescription": "Sky-robed Azotos with sealed seed, braided scroll, crane, clover, clouds, and fertile soil.",
-    "related": ["melanthos", "hydros", "phosphoros", "aesthesia"],
+    "related": ["anthrax", "hydros", "phosphoros", "aesthesia"],
     "image": "/art/deities/azotos.webp",
     "alt": "Azotos stands between blue sky and green soil holding a sealed seed and braided scroll."
   },
@@ -2124,7 +2124,7 @@
     "colors": ["white", "blue", "rust red"],
     "element": "oxygen",
     "family": ["One of the Six Foundations."],
-    "allies": ["Hydros", "Melanthos", "Phosphoros"],
+    "allies": ["Hydros", "Anthrax", "Phosphoros"],
     "rivals": ["none"],
     "bodilyManifestations": ["respiration", "energy release", "reactive stress"],
     "socialManifestations": ["fire tending", "breath rites", "metal weathering"],
@@ -2133,7 +2133,7 @@
     "primaryMyth": "Oxys joins Hydros in the sea and later enters living respiration, bringing both abundant energy and the price of protection.",
     "books": ["I"],
     "visualDescription": "Sharp Oxys breathing twin winds over ocean and forge with blue flame, rusted ring, swift, and eucalyptus.",
-    "related": ["hydros", "melanthos", "phosphoros", "aesthesia"],
+    "related": ["hydros", "anthrax", "phosphoros", "aesthesia"],
     "image": "/art/deities/oxys.webp",
     "alt": "Oxys breathes twin winds over sea and forge beside blue flame and a rusted iron ring."
   },
@@ -2159,7 +2159,7 @@
     "colors": ["pale gold", "bone white", "deep blue"],
     "element": "phosphorus",
     "family": ["One of the Six Foundations."],
-    "allies": ["Azotos", "Oxys", "Melanthos"],
+    "allies": ["Azotos", "Oxys", "Anthrax"],
     "rivals": ["none"],
     "bodilyManifestations": [
       "energy-bearing molecules",
@@ -2172,7 +2172,7 @@
     "primaryMyth": "He sets luminous keys into the first membranes, allowing inner waters to differ from the sea around them.",
     "books": ["I"],
     "visualDescription": "Luminous Phosphoros with threefold key, membrane ring, bone star, fireflies, and grain.",
-    "related": ["azotos", "oxys", "melanthos", "aesthesia"],
+    "related": ["azotos", "oxys", "anthrax", "aesthesia"],
     "image": "/art/deities/phosphoros.webp",
     "alt": "Phosphoros holds a threefold key inside a luminous membrane ring amid bone-white stars and fireflies."
   },
@@ -2198,7 +2198,7 @@
     "colors": ["sulfur yellow", "umber", "blue"],
     "element": "sulfur",
     "family": ["One of the Six Foundations."],
-    "allies": ["Melanthos", "Hydros", "Oxys"],
+    "allies": ["Anthrax", "Hydros", "Oxys"],
     "rivals": ["none"],
     "bodilyManifestations": [
       "stabilized protein form",
@@ -2211,7 +2211,7 @@
     "primaryMyth": "At the ancient vents Theion joins folded living forms while the Six prepare the material threshold of the First Tremor.",
     "books": ["I"],
     "visualDescription": "Volcanic Theion with yellow crystals, folded cords, low blue flame, salamander, mustard, and sea vent.",
-    "related": ["melanthos", "hydros", "oxys", "aesthesia"],
+    "related": ["anthrax", "hydros", "oxys", "aesthesia"],
     "image": "/art/deities/theion.webp",
     "alt": "Theion stands at an ancient sea vent joining folded cords amid yellow crystals and low blue flame."
   }

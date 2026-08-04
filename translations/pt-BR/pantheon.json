@@ -2058,8 +2058,8 @@
     "alt": "Mania de muitos rostos gira sob uma coroa rotatória, com duas tochas, enquanto um morcego atravessa um círculo partido."
   },
   {
-    "slug": "melanthos",
-    "name": "Melanthos",
+    "slug": "anthrax",
+    "name": "Anthrax",
     "pronunciation": "meh-LAN-thoss",
     "chorus": "Os Seis Fundamentos",
     "epithets": ["Fundamento de Ossos Negros", "Guardião das Correntes Vivas"],
@@ -2084,13 +2084,13 @@
     "bodilyManifestations": ["estrutura orgânica", "troca metabólica", "forma dos tecidos"],
     "socialManifestations": ["carvão da lareira", "tinta", "materiais trabalhados"],
     "hymn": "Ancião de Ossos Negros, sustenta a estrada ramificada por onde a forma viva pode viajar.",
-    "invocation": "Melanthos, fundamento de muitos vínculos, concede forma sem aprisionamento.",
-    "primaryMyth": "Antes que qualquer ser sinta, Melanthos aprende vínculos incontáveis e oferece estruturas escuras às águas onde a vida se reunirá.",
+    "invocation": "Anthrax, fundamento de muitos vínculos, concede forma sem aprisionamento.",
+    "primaryMyth": "Antes que qualquer ser sinta, Anthrax aprende vínculos incontáveis e oferece estruturas escuras às águas onde a vida se reunirá.",
     "books": ["I"],
     "visualDescription": "Antigo fundamento de vestes negras, com correntes moleculares ramificadas, diamante, carvão, besouro e samambaia.",
     "related": ["hydros", "azotos", "oxys", "phosphoros", "theion", "aesthesia"],
-    "image": "/art/deities/melanthos.webp",
-    "alt": "Melanthos está sentado em negro e ouro, enquanto correntes ramificadas unem carvão, diamante, besouro e samambaia ancestral."
+    "image": "/art/deities/anthrax.webp",
+    "alt": "Anthrax está sentado em negro e ouro, enquanto correntes ramificadas unem carvão, diamante, besouro e samambaia ancestral."
   },
   {
     "slug": "hydros",
@@ -2114,7 +2114,7 @@
     "colors": ["branco", "azul pálido", "ouro estelar"],
     "element": "hidrogênio",
     "family": ["Um dos Seis Fundamentos."],
-    "allies": ["Oxys", "Melanthos"],
+    "allies": ["Oxys", "Anthrax"],
     "rivals": ["nenhum"],
     "bodilyManifestations": [
       "equilíbrio hídrico",
@@ -2127,7 +2127,7 @@
     "primaryMyth": "Hydros deixa as primeiras estrelas no interior de dádivas mais pesadas e se reúne a Oxys quando os oceanos se juntam.",
     "books": ["I"],
     "visualDescription": "Hydros luminoso passa das estrelas recém-nascidas às correntes oceânicas, com peixes prateados e musgo aquático.",
-    "related": ["oxys", "melanthos", "aesthesia"],
+    "related": ["oxys", "anthrax", "aesthesia"],
     "image": "/art/deities/hydros.webp",
     "alt": "Hydros verte luz estelar pálida em correntes oceânicas que se unem, enquanto peixes prateados nadam abaixo."
   },
@@ -2153,7 +2153,7 @@
     "colors": ["azul do ar", "verde", "úmbria"],
     "element": "nitrogênio",
     "family": ["Um dos Seis Fundamentos."],
-    "allies": ["Melanthos", "Hydros", "Phosphoros"],
+    "allies": ["Anthrax", "Hydros", "Phosphoros"],
     "rivals": ["nenhum"],
     "bodilyManifestations": ["estruturas de aminoácidos", "material herdado", "crescimento"],
     "socialManifestations": ["campos férteis", "preservação de sementes", "ritos atentos ao sopro"],
@@ -2162,7 +2162,7 @@
     "primaryMyth": "Azotos mantém selada sua abundância até que raízes humildes e micróbios abram o portal entre o ar e o solo vivo.",
     "books": ["I"],
     "visualDescription": "Azotos vestido de céu, com semente selada, rolo trançado, grou, trevo, nuvens e solo fértil.",
-    "related": ["melanthos", "hydros", "phosphoros", "aesthesia"],
+    "related": ["anthrax", "hydros", "phosphoros", "aesthesia"],
     "image": "/art/deities/azotos.webp",
     "alt": "Azotos permanece entre o céu azul e o solo verde, segurando uma semente selada e um rolo trançado."
   },
@@ -2188,7 +2188,7 @@
     "colors": ["branco", "azul", "vermelho-ferrugem"],
     "element": "oxigênio",
     "family": ["Uma dos Seis Fundamentos."],
-    "allies": ["Hydros", "Melanthos", "Phosphoros"],
+    "allies": ["Hydros", "Anthrax", "Phosphoros"],
     "rivals": ["nenhum"],
     "bodilyManifestations": ["respiração", "liberação de energia", "estresse reativo"],
     "socialManifestations": ["cuidado do fogo", "ritos do sopro", "desgaste dos metais"],
@@ -2197,7 +2197,7 @@
     "primaryMyth": "Oxys une-se a Hydros no mar e, mais tarde, entra na respiração dos vivos, trazendo energia abundante e o preço da proteção.",
     "books": ["I"],
     "visualDescription": "Oxys de traços agudos sopra ventos gêmeos sobre oceano e forja, com chama azul, anel enferrujado, andorinhão e eucalipto.",
-    "related": ["hydros", "melanthos", "phosphoros", "aesthesia"],
+    "related": ["hydros", "anthrax", "phosphoros", "aesthesia"],
     "image": "/art/deities/oxys.webp",
     "alt": "Oxys sopra ventos gêmeos sobre o mar e a forja, junto a uma chama azul e um anel de ferro enferrujado."
   },
@@ -2223,7 +2223,7 @@
     "colors": ["ouro pálido", "branco-osso", "azul profundo"],
     "element": "fósforo",
     "family": ["Um dos Seis Fundamentos."],
-    "allies": ["Azotos", "Oxys", "Melanthos"],
+    "allies": ["Azotos", "Oxys", "Anthrax"],
     "rivals": ["nenhum"],
     "bodilyManifestations": [
       "moléculas portadoras de energia",
@@ -2240,7 +2240,7 @@
     "primaryMyth": "Ele assenta chaves luminosas nas primeiras membranas, permitindo que as águas interiores difiram do mar que as rodeia.",
     "books": ["I"],
     "visualDescription": "Phosphoros luminoso com chave tríplice, anel de membrana, estrela de osso, vaga-lumes e cereais.",
-    "related": ["azotos", "oxys", "melanthos", "aesthesia"],
+    "related": ["azotos", "oxys", "anthrax", "aesthesia"],
     "image": "/art/deities/phosphoros.webp",
     "alt": "Phosphoros segura uma chave tríplice dentro de um anel de membrana luminosa, entre estrelas branco-osso e vaga-lumes."
   },
@@ -2266,7 +2266,7 @@
     "colors": ["amarelo-enxofre", "úmbria", "azul"],
     "element": "enxofre",
     "family": ["Um dos Seis Fundamentos."],
-    "allies": ["Melanthos", "Hydros", "Oxys"],
+    "allies": ["Anthrax", "Hydros", "Oxys"],
     "rivals": ["nenhum"],
     "bodilyManifestations": [
       "forma proteica estabilizada",
@@ -2283,7 +2283,7 @@
     "primaryMyth": "Nas antigas fumarolas, Theion une formas vivas dobradas, enquanto os Seis preparam o limiar material do Primeiro Tremor.",
     "books": ["I"],
     "visualDescription": "Theion vulcânico com cristais amarelos, cordões dobrados, chama azul baixa, salamandra, mostarda e fumarola marinha.",
-    "related": ["melanthos", "hydros", "oxys", "aesthesia"],
+    "related": ["anthrax", "hydros", "oxys", "aesthesia"],
     "image": "/art/deities/theion.webp",
     "alt": "Theion permanece numa antiga fumarola marinha, unindo cordões dobrados entre cristais amarelos e uma chama azul baixa."
   }
