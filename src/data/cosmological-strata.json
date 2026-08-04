@@ -1,0 +1,50 @@
+{
+  "sixFoundations": {
+    "title": "The Six Foundations",
+    "position": "A pre-Aesthesia cosmological stratum: ancient material powers whose bonds prepare stars, seas, minerals, membranes, and living form before any experience awakens.",
+    "members": ["melanthos", "hydros", "azotos", "oxys", "phosphoros", "theion"],
+    "principle": "They do not feel on behalf of matter. They establish conditions through which living matter may one day cross the threshold into presence."
+  },
+  "mineralCourt": {
+    "title": "The Mineral Court",
+    "position": "A manifold court of earthly salts, bones, stones, currents, and thresholds beneath later living temples.",
+    "members": [
+      {
+        "name": "Sideros",
+        "domain": "Iron, red blood, tools, magnetism, and enduring strength",
+        "symbol": "dark blade beside red earth"
+      },
+      {
+        "name": "Calx",
+        "domain": "Calcium, bone, shell, chalk, and structural reserve",
+        "symbol": "white shell and standing column"
+      },
+      {
+        "name": "Magnesia",
+        "domain": "Magnesium, green leaves, catalytic work, and quiet cellular service",
+        "symbol": "green leaf over pale flame"
+      },
+      {
+        "name": "Natrios",
+        "domain": "Sodium, outer currents, salt, and the gates of excitation",
+        "symbol": "salt crystal beside an opening gate"
+      },
+      {
+        "name": "Kalios",
+        "domain": "Potassium, inner currents, living balance, and returning rest",
+        "symbol": "fruit, inward tide, and closing gate"
+      },
+      {
+        "name": "Chloros",
+        "domain": "Chloride, balancing waters, salt partnership, and guarded acidity",
+        "symbol": "paired salt vessel and green wave"
+      }
+    ],
+    "note": "The Court is honored collectively in the present illumination; individual full pages may be opened in later canonical work."
+  },
+  "hundredAndEighteenNames": {
+    "title": "The Hundred and Eighteen Names of Matter",
+    "description": "The collective litany of the known elemental names, from the lightest breath of stars to the briefest heavy presences. No single list exhausts their combinations, transformations, or future revelation.",
+    "ritualUse": "Recited collectively as a praise of material plurality, never as a claim that the names are independent emotional divinities."
+  }
+}

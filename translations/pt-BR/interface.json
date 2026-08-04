@@ -1,0 +1,64 @@
+{
+  "site": {
+    "title": "Estésia",
+    "tagline": "Antes que o mundo pudesse ser amado, temido ou lamentado, primeiro precisou ser sentido.",
+    "skipToContent": "Pular para o conteúdo"
+  },
+  "nav": {
+    "home": "Início",
+    "aesthesiad": "A Estesiada",
+    "pantheon": "Panteão",
+    "relations": "Relações",
+    "rites": "Ritos",
+    "chronology": "Cronologia",
+    "gallery": "Galeria",
+    "glossary": "Glossário",
+    "about": "Sobre",
+    "communion": "Comunhão"
+  },
+  "actions": {
+    "read": "Ler",
+    "explore": "Explorar",
+    "search": "Buscar",
+    "clear": "Limpar",
+    "close": "Fechar",
+    "previous": "Anterior",
+    "next": "Próximo",
+    "print": "Imprimir",
+    "download": "Baixar",
+    "share": "Compartilhar"
+  },
+  "reader": {
+    "book": "Livro",
+    "canto": "Canto",
+    "prologue": "Prólogo",
+    "epilogue": "Epílogo",
+    "readingProgress": "Progresso de leitura",
+    "fontSize": "Tamanho do texto",
+    "lightMode": "Modo claro",
+    "nightMode": "Modo noturno",
+    "markComplete": "Marcar como lido"
+  },
+  "pantheon": {
+    "allChoruses": "Todos os coros",
+    "domain": "Domínio",
+    "symbols": "Símbolos",
+    "relations": "Relações",
+    "hymn": "Hino",
+    "invocation": "Invocação",
+    "myth": "Mito principal",
+    "manifestations": "Manifestações",
+    "related": "Entidades relacionadas"
+  },
+  "accessibility": {
+    "language": "Idioma",
+    "menu": "Menu",
+    "imagePlaceholder": "Imagem provisória claramente identificada",
+    "reducedMotion": "Movimento reduzido respeitado"
+  },
+  "footer": {
+    "canon": "Cânone inicial em inglês",
+    "contentLicense": "Textos e arte: CC BY-SA 4.0",
+    "codeLicense": "Código: MIT"
+  }
+}

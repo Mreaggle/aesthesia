@@ -1,0 +1,505 @@
+{
+  "status": "generated-complete",
+  "note": "Every path is stable. All canonical assets are generated and paired with stable WebP paths.",
+  "portraits": [
+    {
+      "slug": "aesthesia",
+      "path": "/art/deities/aesthesia.webp",
+      "prompt": "/art/prompts/deities/aesthesia.md",
+      "alt": "Aesthesia veiled in pearl and blue, golden nerve-lines glowing on her skin, eyes open in her palms above a sacred octopus.",
+      "placeholder": false
+    },
+    {
+      "slug": "psyche",
+      "path": "/art/deities/psyche.webp",
+      "prompt": "/art/prompts/deities/psyche.md",
+      "alt": "Psyche with butterfly wings holds a bright lamp and a sealed vessel at a moonlit doorway.",
+      "placeholder": false
+    },
+    {
+      "slug": "logos",
+      "path": "/art/deities/logos.webp",
+      "prompt": "/art/prompts/deities/logos.md",
+      "alt": "Logos sits with scroll and compass as a speaking flame burns before the mouth and an owl watches.",
+      "placeholder": false
+    },
+    {
+      "slug": "mnemosyne",
+      "path": "/art/deities/mnemosyne.webp",
+      "prompt": "/art/prompts/deities/mnemosyne.md",
+      "alt": "Mnemosyne stands beside a deep well with wax tablets, stars, bees, and rosemary.",
+      "placeholder": false
+    },
+    {
+      "slug": "lethe",
+      "path": "/art/deities/lethe.webp",
+      "prompt": "/art/prompts/deities/lethe.md",
+      "alt": "Lethe rises veiled from a misty river, holding a plain cup among poppies and a pale moth.",
+      "placeholder": false
+    },
+    {
+      "slug": "phantasia",
+      "path": "/art/deities/phantasia.webp",
+      "prompt": "/art/prompts/deities/phantasia.md",
+      "alt": "Phantasia has a mirrored face and luminous mist robes from which impossible animals and landscapes emerge.",
+      "placeholder": false
+    },
+    {
+      "slug": "poiesis",
+      "path": "/art/deities/poiesis.webp",
+      "prompt": "/art/prompts/deities/poiesis.md",
+      "alt": "Poiesis works at a loom amid a lyre, chisel, pigments, and a spider, her hands stained with color.",
+      "placeholder": false
+    },
+    {
+      "slug": "hedone",
+      "path": "/art/deities/hedone.webp",
+      "prompt": "/art/prompts/deities/hedone.md",
+      "alt": "Hedone stands crowned with roses, offering honey and pomegranate beside a dove and a full cup.",
+      "placeholder": false
+    },
+    {
+      "slug": "algos",
+      "path": "/art/deities/algos.webp",
+      "prompt": "/art/prompts/deities/algos.md",
+      "alt": "Scarred Algos holds a red lamp and bell amid thorns and nettles as a scorpion rests nearby.",
+      "placeholder": false
+    },
+    {
+      "slug": "euphrosyne",
+      "path": "/art/deities/euphrosyne.webp",
+      "prompt": "/art/prompts/deities/euphrosyne.md",
+      "alt": "Flower-crowned Euphrosyne dances with a garland and festive cup as a swallow circles above.",
+      "placeholder": false
+    },
+    {
+      "slug": "eudaimonia",
+      "path": "/art/deities/eudaimonia.webp",
+      "prompt": "/art/prompts/deities/eudaimonia.md",
+      "alt": "Leaf-crowned Eudaimonia walks a long path carrying fruit, tools, and books beside a deer.",
+      "placeholder": false
+    },
+    {
+      "slug": "euthymia",
+      "path": "/art/deities/euthymia.webp",
+      "prompt": "/art/prompts/deities/euthymia.md",
+      "alt": "Euthymia sits with bread and a steady lamp while a domestic dog rests at the bench.",
+      "placeholder": false
+    },
+    {
+      "slug": "hesychia",
+      "path": "/art/deities/hesychia.webp",
+      "prompt": "/art/prompts/deities/hesychia.md",
+      "alt": "Veiled Hesychia sits beside an unmoving moonlit lake as a heron stands among water lilies.",
+      "placeholder": false
+    },
+    {
+      "slug": "elpis",
+      "path": "/art/deities/elpis.webp",
+      "prompt": "/art/prompts/deities/elpis.md",
+      "alt": "Elpis holds a sealed jar and budding branch while a nightingale faces a distant dawn star.",
+      "placeholder": false
+    },
+    {
+      "slug": "thauma",
+      "path": "/art/deities/thauma.webp",
+      "prompt": "/art/prompts/deities/thauma.md",
+      "alt": "Star-cloaked Thauma gazes at a crystal and shell while a peacock spreads restrained rainbow feathers.",
+      "placeholder": false
+    },
+    {
+      "slug": "anesis",
+      "path": "/art/deities/anesis.webp",
+      "prompt": "/art/prompts/deities/anesis.md",
+      "alt": "Anesis loosens a knotted cord beside an open window as a hare rests near removed sandals.",
+      "placeholder": false
+    },
+    {
+      "slug": "eros",
+      "path": "/art/deities/eros.webp",
+      "prompt": "/art/prompts/deities/eros.md",
+      "alt": "Winged Eros lowers a bow beside a covered flame, sparrows, and myrtle at a moonlit threshold.",
+      "placeholder": false
+    },
+    {
+      "slug": "anteros",
+      "path": "/art/deities/anteros.webp",
+      "prompt": "/art/prompts/deities/anteros.md",
+      "alt": "Anteros holds joined arrows before a double mirror while paired swans rest among honeysuckle.",
+      "placeholder": false
+    },
+    {
+      "slug": "himeros",
+      "path": "/art/deities/himeros.webp",
+      "prompt": "/art/prompts/deities/himeros.md",
+      "alt": "Myrtle-crowned Himeros raises a torch before a guarded doorway while a hare watches.",
+      "placeholder": false
+    },
+    {
+      "slug": "pothos",
+      "path": "/art/deities/pothos.webp",
+      "prompt": "/art/prompts/deities/pothos.md",
+      "alt": "Pothos reaches toward a distant flower beyond a blue horizon as a ship sails below.",
+      "placeholder": false
+    },
+    {
+      "slug": "philotes",
+      "path": "/art/deities/philotes.webp",
+      "prompt": "/art/prompts/deities/philotes.md",
+      "alt": "Philotes gently joins two seated figures with a ribbon beside ivy, a shared lamp, and a cat.",
+      "placeholder": false
+    },
+    {
+      "slug": "storge",
+      "path": "/art/deities/storge.webp",
+      "prompt": "/art/prompts/deities/storge.md",
+      "alt": "Storge shelters children and animals beside a hearth while a she-bear guards the oak-framed doorway.",
+      "placeholder": false
+    },
+    {
+      "slug": "eleos",
+      "path": "/art/deities/eleos.webp",
+      "prompt": "/art/prompts/deities/eleos.md",
+      "alt": "Eleos kneels with open hands, water, and white cloth beside the wounded while a doe waits under willow.",
+      "placeholder": false
+    },
+    {
+      "slug": "pistis",
+      "path": "/art/deities/pistis.webp",
+      "prompt": "/art/prompts/deities/pistis.md",
+      "alt": "Pistis stands at a stone bridge holding a key and seal while a faithful dog waits beside cedar.",
+      "placeholder": false
+    },
+    {
+      "slug": "charis",
+      "path": "/art/deities/charis.webp",
+      "prompt": "/art/prompts/deities/charis.md",
+      "alt": "Charis offers a loaf, roses, and music as a swan stands beside a circle of dancers.",
+      "placeholder": false
+    },
+    {
+      "slug": "penthos",
+      "path": "/art/deities/penthos.webp",
+      "prompt": "/art/prompts/deities/penthos.md",
+      "alt": "Hooded Penthos holds a broken lyre and cypress branch in rain as a raven watches an empty chair.",
+      "placeholder": false
+    },
+    {
+      "slug": "oizys",
+      "path": "/art/deities/oizys.webp",
+      "prompt": "/art/prompts/deities/oizys.md",
+      "alt": "Ash-veiled Oizys sits with an empty bowl and extinguished lamp while a night moth circles in darkness.",
+      "placeholder": false
+    },
+    {
+      "slug": "aidos",
+      "path": "/art/deities/aidos.webp",
+      "prompt": "/art/prompts/deities/aidos.md",
+      "alt": "Veiled Aidos holds two red threads, one a dignified boundary and one a broken bond.",
+      "placeholder": false
+    },
+    {
+      "slug": "aporia",
+      "path": "/art/deities/aporia.webp",
+      "prompt": "/art/prompts/deities/aporia.md",
+      "alt": "Aporia pauses before a labyrinth holding a broken compass while a curious crow examines three paths.",
+      "placeholder": false
+    },
+    {
+      "slug": "eremia",
+      "path": "/art/deities/eremia.webp",
+      "prompt": "/art/prompts/deities/eremia.md",
+      "alt": "Eremia stands alone with a lantern in a vast field as a lone wolf waits near juniper.",
+      "placeholder": false
+    },
+    {
+      "slug": "metameleia",
+      "path": "/art/deities/metameleia.webp",
+      "prompt": "/art/prompts/deities/metameleia.md",
+      "alt": "Metameleia looks back while repairing a broken clay vessel with bright golden seams.",
+      "placeholder": false
+    },
+    {
+      "slug": "nostos",
+      "path": "/art/deities/nostos.webp",
+      "prompt": "/art/prompts/deities/nostos.md",
+      "alt": "Nostos carries a sheltered household flame from a ship toward a doorway as a swallow returns.",
+      "placeholder": false
+    },
+    {
+      "slug": "akedia",
+      "path": "/art/deities/akedia.webp",
+      "prompt": "/art/prompts/deities/akedia.md",
+      "alt": "Akedia reclines beneath the noonday sun beside a stopped hourglass, unused tool, and slow snail.",
+      "placeholder": false
+    },
+    {
+      "slug": "phobos",
+      "path": "/art/deities/phobos.webp",
+      "prompt": "/art/prompts/deities/phobos.md",
+      "alt": "Armored Phobos raises a watchful shield beside a dark horse and hawthorn beneath distant battle smoke.",
+      "placeholder": false
+    },
+    {
+      "slug": "deimos",
+      "path": "/art/deities/deimos.webp",
+      "prompt": "/art/prompts/deities/deimos.md",
+      "alt": "Deimos wears a scream-shaped mask and black armor while a red horse rears over broken battle lines.",
+      "placeholder": false
+    },
+    {
+      "slug": "phrike",
+      "path": "/art/deities/phrike.webp",
+      "prompt": "/art/prompts/deities/phrike.md",
+      "alt": "Pale Phrike recoils in cold wind, hair raised, beside a hare and trembling bronze bell.",
+      "placeholder": false
+    },
+    {
+      "slug": "merimna",
+      "path": "/art/deities/merimna.webp",
+      "prompt": "/art/prompts/deities/merimna.md",
+      "alt": "Many-eyed Merimna weaves endless knotted threads beneath a lunar clock while a sparrow keeps watch.",
+      "placeholder": false
+    },
+    {
+      "slug": "orge",
+      "path": "/art/deities/orge.webp",
+      "prompt": "/art/prompts/deities/orge.md",
+      "alt": "Red-haired Orge stands behind a line in the earth holding a contained brazier beside a broken chain and boar.",
+      "placeholder": false
+    },
+    {
+      "slug": "lyssa",
+      "path": "/art/deities/lyssa.webp",
+      "prompt": "/art/prompts/deities/lyssa.md",
+      "alt": "Wild-haired Lyssa whirls twin torches beside a broken bridle and a foaming hound.",
+      "placeholder": false
+    },
+    {
+      "slug": "phthonos",
+      "path": "/art/deities/phthonos.webp",
+      "prompt": "/art/prompts/deities/phthonos.md",
+      "alt": "Grey-green Phthonos hides another's fruit under cloth while a serpent coils through thorn vine.",
+      "placeholder": false
+    },
+    {
+      "slug": "bdelugmia",
+      "path": "/art/deities/bdelugmia.webp",
+      "prompt": "/art/prompts/deities/bdelugmia.md",
+      "alt": "Masked Bdelugmia draws a salt circle beside bitter herbs and a sealed vessel while a vulture watches.",
+      "placeholder": false
+    },
+    {
+      "slug": "nemesis",
+      "path": "/art/deities/nemesis.webp",
+      "prompt": "/art/prompts/deities/nemesis.md",
+      "alt": "Winged Nemesis holds scales and a bridle beside a wheel, griffin, and marked boundary stone.",
+      "placeholder": false
+    },
+    {
+      "slug": "zelos",
+      "path": "/art/deities/zelos.webp",
+      "prompt": "/art/prompts/deities/zelos.md",
+      "alt": "Zelos stands at a starting line holding a torch and unworn laurel while a falcon watches two paths.",
+      "placeholder": false
+    },
+    {
+      "slug": "styx",
+      "path": "/art/deities/styx.webp",
+      "prompt": "/art/prompts/deities/styx.md",
+      "alt": "Styx rises as a regal figure of black water and basalt beside an oath tablet and water serpent.",
+      "placeholder": false
+    },
+    {
+      "slug": "harmonia",
+      "path": "/art/deities/harmonia.webp",
+      "prompt": "/art/prompts/deities/harmonia.md",
+      "alt": "Harmonia stands between joined hands holding a lyre and storied necklace as a dove rests in olive.",
+      "placeholder": false
+    },
+    {
+      "slug": "alke",
+      "path": "/art/deities/alke.webp",
+      "prompt": "/art/prompts/deities/alke.md",
+      "alt": "Alke advances beneath an oak with shield and short spear while a lioness walks beside her.",
+      "placeholder": false
+    },
+    {
+      "slug": "horme",
+      "path": "/art/deities/horme.webp",
+      "prompt": "/art/prompts/deities/horme.md",
+      "alt": "Horme takes a first stride through an open door carrying a torch as a horse faces the dawn.",
+      "placeholder": false
+    },
+    {
+      "slug": "sophrosyne",
+      "path": "/art/deities/sophrosyne.webp",
+      "prompt": "/art/prompts/deities/sophrosyne.md",
+      "alt": "Sophrosyne carefully mixes water and wine beside scales, sage, and a tortoise.",
+      "placeholder": false
+    },
+    {
+      "slug": "ekplexis",
+      "path": "/art/deities/ekplexis.webp",
+      "prompt": "/art/prompts/deities/ekplexis.md",
+      "alt": "Winged Ekplexis turns at a suddenly opened door as lightning reveals a deer and falling star.",
+      "placeholder": false
+    },
+    {
+      "slug": "eris",
+      "path": "/art/deities/eris.webp",
+      "prompt": "/art/prompts/deities/eris.md",
+      "alt": "Eris offers a golden apple between divided figures as black threads separate and a raven watches.",
+      "placeholder": false
+    },
+    {
+      "slug": "hybris",
+      "path": "/art/deities/hybris.webp",
+      "prompt": "/art/prompts/deities/hybris.md",
+      "alt": "Towering Hybris steps across boundary stones holding an overflowing cup beneath a cracked crown.",
+      "placeholder": false
+    },
+    {
+      "slug": "ate",
+      "path": "/art/deities/ate.webp",
+      "prompt": "/art/prompts/deities/ate.md",
+      "alt": "Veiled Ate floats above heads carrying an inverted lamp while broken ground remains hidden below.",
+      "placeholder": false
+    },
+    {
+      "slug": "apate",
+      "path": "/art/deities/apate.webp",
+      "prompt": "/art/prompts/deities/apate.md",
+      "alt": "Apate offers a false mirror amid many masks while a fox watches her concealed hand.",
+      "placeholder": false
+    },
+    {
+      "slug": "amechania",
+      "path": "/art/deities/amechania.webp",
+      "prompt": "/art/prompts/deities/amechania.md",
+      "alt": "Amechania sits empty-handed before a door without a handle among broken tools and slack cords.",
+      "placeholder": false
+    },
+    {
+      "slug": "mania",
+      "path": "/art/deities/mania.webp",
+      "prompt": "/art/prompts/deities/mania.md",
+      "alt": "Many-faced Mania spins beneath a rotating crown with twin torches as a bat crosses a broken circle.",
+      "placeholder": false
+    },
+    {
+      "slug": "melanthos",
+      "path": "/art/deities/melanthos.webp",
+      "prompt": "/art/prompts/deities/melanthos.md",
+      "alt": "Melanthos sits in black and gold as branching chains join charcoal, diamond, beetle, and ancient fern.",
+      "placeholder": false
+    },
+    {
+      "slug": "hydros",
+      "path": "/art/deities/hydros.webp",
+      "prompt": "/art/prompts/deities/hydros.md",
+      "alt": "Hydros pours pale stellar light into joining ocean streams while silver fish move below.",
+      "placeholder": false
+    },
+    {
+      "slug": "azotos",
+      "path": "/art/deities/azotos.webp",
+      "prompt": "/art/prompts/deities/azotos.md",
+      "alt": "Azotos stands between blue sky and green soil holding a sealed seed and braided scroll.",
+      "placeholder": false
+    },
+    {
+      "slug": "oxys",
+      "path": "/art/deities/oxys.webp",
+      "prompt": "/art/prompts/deities/oxys.md",
+      "alt": "Oxys breathes twin winds over sea and forge beside blue flame and a rusted iron ring.",
+      "placeholder": false
+    },
+    {
+      "slug": "phosphoros",
+      "path": "/art/deities/phosphoros.webp",
+      "prompt": "/art/prompts/deities/phosphoros.md",
+      "alt": "Phosphoros holds a threefold key inside a luminous membrane ring amid bone-white stars and fireflies.",
+      "placeholder": false
+    },
+    {
+      "slug": "theion",
+      "path": "/art/deities/theion.webp",
+      "prompt": "/art/prompts/deities/theion.md",
+      "alt": "Theion stands at an ancient sea vent joining folded cords amid yellow crystals and low blue flame.",
+      "placeholder": false
+    }
+  ],
+  "scenes": [
+    {
+      "slug": "aesthesiad-cover",
+      "path": "/art/books/aesthesiad.webp",
+      "prompt": "/art/prompts/books/aesthesiad.md",
+      "alt": "A sacred spiral eye opens over stars, sea, and living membranes on the cover of The Aesthesiad.",
+      "placeholder": false
+    },
+    {
+      "slug": "book-01",
+      "path": "/art/books/book-01.webp",
+      "prompt": "/art/prompts/books/book-01.md",
+      "alt": "The First Tremor passes from ancient stars through ocean life on the cover of The Waking of Matter.",
+      "placeholder": false
+    },
+    {
+      "slug": "book-02",
+      "path": "/art/books/book-02.webp",
+      "prompt": "/art/prompts/books/book-02.md",
+      "alt": "Psyche lifts a luminous veil between fragmented senses and an inward world.",
+      "placeholder": false
+    },
+    {
+      "slug": "book-03",
+      "path": "/art/books/book-03.webp",
+      "prompt": "/art/prompts/books/book-03.md",
+      "alt": "Emotional powers gather around the pulse of Aesthesia beneath branching bodily messengers.",
+      "placeholder": false
+    },
+    {
+      "slug": "book-04",
+      "path": "/art/books/book-04.webp",
+      "prompt": "/art/prompts/books/book-04.md",
+      "alt": "The Inner Temple divides under Eris while Harmonia guards a central flame.",
+      "placeholder": false
+    },
+    {
+      "slug": "book-05",
+      "path": "/art/books/book-05.webp",
+      "prompt": "/art/prompts/books/book-05.md",
+      "alt": "A diverse communion shares light, bread, lament, art, and care in the first living temple.",
+      "placeholder": false
+    },
+    {
+      "slug": "pantheon-collective",
+      "path": "/art/scenes/pantheon-collective.webp",
+      "prompt": "/art/prompts/scenes/pantheon-collective.md",
+      "alt": "The Aesthesic Pantheon arranged as an illuminated constellation around Aesthesia and Psyche.",
+      "placeholder": false
+    },
+    {
+      "slug": "first-tremor",
+      "path": "/art/scenes/first-tremor.webp",
+      "prompt": "/art/prompts/scenes/first-tremor.md",
+      "alt": "A first distributed glimmer of felt difference appears across uncertain ancient sea creatures.",
+      "placeholder": false
+    },
+    {
+      "slug": "messengers",
+      "path": "/art/scenes/messengers-beneath-the-skin.webp",
+      "prompt": "/art/prompts/scenes/messengers-beneath-the-skin.md",
+      "alt": "Ten herald-like currents move through a symbolic living body without appearing as gods.",
+      "placeholder": false
+    },
+    {
+      "slug": "inner-temple",
+      "path": "/art/scenes/inner-temple.webp",
+      "prompt": "/art/prompts/scenes/inner-temple.md",
+      "alt": "An illuminated cross-section of the Inner Temple gives each emotional power a bounded chamber around a living center.",
+      "placeholder": false
+    }
+  ]
+}

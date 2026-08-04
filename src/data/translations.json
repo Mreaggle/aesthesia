@@ -1,0 +1,32 @@
+{
+  "authoritativeLocale": "en",
+  "locales": [
+    { "code": "en", "name": "English", "status": "complete", "direction": "ltr" },
+    {
+      "code": "pt-BR",
+      "name": "Português brasileiro",
+      "status": "foundational",
+      "direction": "ltr"
+    }
+  ],
+  "canonicalNames": {
+    "Aesthesia": { "en": "Aesthesia", "pt-BR": "Estésia" },
+    "Aesthesism": { "en": "Aesthesism", "pt-BR": "Estesismo" },
+    "Aesthesic": {
+      "en": "Aesthesic",
+      "pt-BR": { "masculine": "estésico", "feminine": "estésica" }
+    },
+    "The Aesthesiad": { "en": "The Aesthesiad", "pt-BR": "A Estesiada" },
+    "The Aesthesic Pantheon": { "en": "The Aesthesic Pantheon", "pt-BR": "Panteão Estésico" },
+    "The Aesthesic Tradition": { "en": "The Aesthesic Tradition", "pt-BR": "Tradição Estésica" },
+    "The Aesthesic Communion": { "en": "The Aesthesic Communion", "pt-BR": "Comunhão Estésica" }
+  },
+  "properNameRule": "Names of divinities remain unchanged across locales unless included in canonicalNames.",
+  "requiredSections": [
+    "interface",
+    "canonical names",
+    "foundational glossary",
+    "book summaries",
+    "institutional pages"
+  ]
+}

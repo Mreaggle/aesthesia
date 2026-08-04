@@ -1,0 +1,66 @@
+{
+  "currency": "USD",
+  "budget": 9,
+  "generationStopThreshold": 7,
+  "reservedForCorrections": 2,
+  "estimatedCumulative": 3.92,
+  "actualCumulative": null,
+  "requests": [
+    {
+      "phase": "initial-style-validation",
+      "requests": 4,
+      "successful": 3,
+      "failedModeration": 1,
+      "delivered": 0,
+      "path": "built-in",
+      "note": "Superseded after the required art-direction correction."
+    },
+    {
+      "phase": "corrected-style-validation",
+      "requests": 3,
+      "successful": 3,
+      "delivered": 3,
+      "path": "built-in"
+    },
+    {
+      "phase": "pantheon-production",
+      "requests": 58,
+      "successful": 57,
+      "failedModeration": 1,
+      "delivered": 57,
+      "path": "gpt-image-2-api",
+      "quality": "medium",
+      "size": "1024x1280"
+    },
+    {
+      "phase": "mania-correction",
+      "requests": 1,
+      "successful": 1,
+      "delivered": 1,
+      "path": "built-in"
+    },
+    {
+      "phase": "books-and-scenes",
+      "requests": 10,
+      "successful": 9,
+      "failedModeration": 1,
+      "delivered": 9,
+      "path": "gpt-image-2-api",
+      "quality": "medium",
+      "sizes": ["1024x1280", "1536x1024"]
+    },
+    {
+      "phase": "inner-temple-correction",
+      "requests": 1,
+      "successful": 1,
+      "delivered": 1,
+      "path": "built-in"
+    }
+  ],
+  "deliveredImages": 71,
+  "successfulRequests": 74,
+  "failedRequests": 3,
+  "status": "complete-below-threshold",
+  "estimateBasis": "Conservative token-based estimate for medium gpt-image-2 outputs plus prompt input. Built-in calls do not expose per-call billing.",
+  "actualCostNote": "The provided generation CLI and built-in tool did not return billable usage or dashboard charges. Actual cumulative spend is therefore recorded as null rather than invented; consult the API project billing dashboard for the settled amount."
+}

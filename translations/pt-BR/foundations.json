@@ -1,0 +1,41 @@
+{
+  "title": "As Seis Fundações",
+  "position": "Estrato cosmológico anterior ao despertar de Estésia: potências materiais antigas cujas ligações preparam estrelas, mares, minerais, membranas e formas vivas.",
+  "members": [
+    {
+      "name": "Melanthos",
+      "domain": "carbono, forma durável e estruturas ramificadas da matéria viva",
+      "epithets": ["Fundação de Ossos Negros", "Guardião das Cadeias Vivas"]
+    },
+    {
+      "name": "Hydros",
+      "domain": "hidrogênio, abundância primordial e a ligação mais leve",
+      "epithets": ["Primeira Leveza", "Companheiro de Todo Mar"]
+    },
+    {
+      "name": "Azotos",
+      "domain": "nitrogênio, reserva atmosférica e ligações do crescimento e da herança",
+      "epithets": ["Vastidão Silenciosa", "Guardião das Instruções Ocultas"]
+    },
+    {
+      "name": "Oxys",
+      "domain": "oxigênio, transformação reativa, respiração e combustão",
+      "epithets": ["Respiração Aguda", "Devorador Luminoso"]
+    },
+    {
+      "name": "Phosphoros",
+      "domain": "fósforo, ligações portadoras de energia, membranas e continuidade herdada",
+      "epithets": ["Portador da Luz Ligada", "Guardião da Chave Viva"]
+    },
+    {
+      "name": "Theion",
+      "domain": "enxofre, fogo transformador, odor mineral e ligações estabilizadoras das formas vivas",
+      "epithets": ["Ligador de Fogo Amarelo", "Guardião da Forma Dobrada"]
+    }
+  ],
+  "mineralCourt": {
+    "title": "A Corte Mineral",
+    "members": ["Sideros", "Calx", "Magnesia", "Natrios", "Kalios", "Chloros"]
+  },
+  "hundredAndEighteenNames": "Os Cento e Dezoito Nomes da Matéria"
+}

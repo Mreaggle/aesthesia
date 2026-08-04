@@ -1,0 +1,482 @@
+[
+  {
+    "source": "aesthesia",
+    "target": "psyche",
+    "type": "awakens",
+    "note": "Aesthesia becomes individually sayable through Psyche."
+  },
+  {
+    "source": "aesthesia",
+    "target": "logos",
+    "type": "sibling",
+    "note": "Eternal counterparts: felt presence and articulated order."
+  },
+  {
+    "source": "aesthesia",
+    "target": "phantasia",
+    "type": "parent",
+    "note": "Phantasia arises from Aesthesia's meeting with Psyche."
+  },
+  {
+    "source": "psyche",
+    "target": "phantasia",
+    "type": "parent",
+    "note": "Phantasia arises from Psyche's inward veil."
+  },
+  {
+    "source": "psyche",
+    "target": "eros",
+    "type": "lover",
+    "note": "Their tested union preserves desire and individual soul."
+  },
+  { "source": "psyche", "target": "hedone", "type": "parent", "note": "Hedone is their daughter." },
+  { "source": "eros", "target": "hedone", "type": "parent", "note": "Hedone is their daughter." },
+  {
+    "source": "phantasia",
+    "target": "poiesis",
+    "type": "parent",
+    "note": "Phantasia gives Poiesis inward form."
+  },
+  {
+    "source": "logos",
+    "target": "poiesis",
+    "type": "parent",
+    "note": "Logos gives Poiesis measure and articulation."
+  },
+  {
+    "source": "mnemosyne",
+    "target": "lethe",
+    "type": "sibling",
+    "note": "Opposite and necessary sisters."
+  },
+  {
+    "source": "mnemosyne",
+    "target": "lethe",
+    "type": "mirror",
+    "note": "Keeping and releasing reveal one another's limits."
+  },
+  {
+    "source": "mnemosyne",
+    "target": "nostos",
+    "type": "accompanies",
+    "note": "Memory accompanies every meaningful return."
+  },
+  {
+    "source": "pothos",
+    "target": "nostos",
+    "type": "accompanies",
+    "note": "Longing travels beside return."
+  },
+  {
+    "source": "eros",
+    "target": "anteros",
+    "type": "sibling",
+    "note": "Companions in the circle of the Erotes."
+  },
+  {
+    "source": "eros",
+    "target": "himeros",
+    "type": "sibling",
+    "note": "Companions in the circle of the Erotes."
+  },
+  {
+    "source": "eros",
+    "target": "pothos",
+    "type": "sibling",
+    "note": "Companions in the circle of the Erotes."
+  },
+  {
+    "source": "anteros",
+    "target": "himeros",
+    "type": "sibling",
+    "note": "Answer and urgency among the Erotes."
+  },
+  {
+    "source": "anteros",
+    "target": "pothos",
+    "type": "sibling",
+    "note": "Answer and distance among the Erotes."
+  },
+  {
+    "source": "himeros",
+    "target": "pothos",
+    "type": "sibling",
+    "note": "Near and distant longing among the Erotes."
+  },
+  {
+    "source": "hedone",
+    "target": "sophrosyne",
+    "type": "rival",
+    "note": "Pleasure resists and needs a fitting vessel."
+  },
+  {
+    "source": "sophrosyne",
+    "target": "hedone",
+    "type": "moderates",
+    "note": "Measure makes delight sustainable and shareable."
+  },
+  {
+    "source": "algos",
+    "target": "eleos",
+    "type": "awakens",
+    "note": "Pain's bell awakens compassionate care."
+  },
+  {
+    "source": "eleos",
+    "target": "penthos",
+    "type": "accompanies",
+    "note": "Compassion kneels beside grief."
+  },
+  {
+    "source": "elpis",
+    "target": "oizys",
+    "type": "rival",
+    "note": "Hope keeps a horizon open before despair."
+  },
+  {
+    "source": "horme",
+    "target": "akedia",
+    "type": "rival",
+    "note": "First movement opposes inertia."
+  },
+  {
+    "source": "akedia",
+    "target": "horme",
+    "type": "mirror",
+    "note": "Stillness and initiative expose each other's excess."
+  },
+  {
+    "source": "aporia",
+    "target": "amechania",
+    "type": "awakens",
+    "note": "Unresolved impasse can awaken perceived helplessness."
+  },
+  {
+    "source": "amechania",
+    "target": "aporia",
+    "type": "mirror",
+    "note": "Amechania is Aporia's shadow."
+  },
+  {
+    "source": "phobos",
+    "target": "deimos",
+    "type": "sibling",
+    "note": "Sons and battlefield companions of Ares."
+  },
+  {
+    "source": "phobos",
+    "target": "alke",
+    "type": "rival",
+    "note": "Fear and courage contend and cooperate."
+  },
+  {
+    "source": "phobos",
+    "target": "alke",
+    "type": "ally",
+    "note": "Together they distinguish warning from needed action."
+  },
+  {
+    "source": "orge",
+    "target": "nemesis",
+    "type": "transforms_into",
+    "note": "Measured anger becomes just correction."
+  },
+  {
+    "source": "orge",
+    "target": "lyssa",
+    "type": "transforms_into",
+    "note": "Unbounded anger may become rage."
+  },
+  {
+    "source": "sophrosyne",
+    "target": "orge",
+    "type": "moderates",
+    "note": "Measure contains anger without extinguishing its warning."
+  },
+  {
+    "source": "sophrosyne",
+    "target": "lyssa",
+    "type": "moderates",
+    "note": "Measure separates consuming frenzy from boundary defense."
+  },
+  {
+    "source": "zelos",
+    "target": "alke",
+    "type": "ally",
+    "note": "Courage guides emulation through honest effort."
+  },
+  {
+    "source": "zelos",
+    "target": "phthonos",
+    "type": "ally",
+    "note": "Envy tempts zeal toward another's fall."
+  },
+  {
+    "source": "zelos",
+    "target": "phthonos",
+    "type": "rival",
+    "note": "Zelos must choose emulation over resentment."
+  },
+  { "source": "styx", "target": "zelos", "type": "parent", "note": "Zelos is a child of Styx." },
+  {
+    "source": "aidos",
+    "target": "nemesis",
+    "type": "sibling",
+    "note": "Liminal sisters of regard and proportion."
+  },
+  {
+    "source": "aidos",
+    "target": "pistis",
+    "type": "sibling",
+    "note": "Liminal sisters of regard and trust."
+  },
+  {
+    "source": "nemesis",
+    "target": "pistis",
+    "type": "sibling",
+    "note": "Liminal keepers of accountable relation."
+  },
+  {
+    "source": "nemesis",
+    "target": "hybris",
+    "type": "rival",
+    "note": "Proportion corrects contempt for limits."
+  },
+  {
+    "source": "harmonia",
+    "target": "eris",
+    "type": "rival",
+    "note": "Truthful concord opposes manufactured division."
+  },
+  {
+    "source": "harmonia",
+    "target": "sophrosyne",
+    "type": "ally",
+    "note": "Integration depends upon measure."
+  },
+  {
+    "source": "pistis",
+    "target": "apate",
+    "type": "rival",
+    "note": "Trust and deception contest the bridge between persons."
+  },
+  {
+    "source": "apate",
+    "target": "ate",
+    "type": "ally",
+    "note": "Deception conceals the ground on which ruin walks."
+  },
+  {
+    "source": "hybris",
+    "target": "ate",
+    "type": "ally",
+    "note": "Arrogance invites disastrous blindness."
+  },
+  { "source": "eris", "target": "hybris", "type": "ally", "note": "Discord magnifies excess." },
+  { "source": "eris", "target": "lyssa", "type": "awakens", "note": "Discord can unleash rage." },
+  {
+    "source": "logos",
+    "target": "ate",
+    "type": "rival",
+    "note": "Articulation contests ruinous blindness but can itself become proud."
+  },
+  {
+    "source": "phantasia",
+    "target": "apate",
+    "type": "rival",
+    "note": "Imagination forms possibilities; deception passes a pleasing form as fact."
+  },
+  { "source": "pistis", "target": "philotes", "type": "ally", "note": "Trust sustains intimacy." },
+  {
+    "source": "charis",
+    "target": "phthonos",
+    "type": "rival",
+    "note": "Gratitude and generosity oppose possessive comparison."
+  },
+  {
+    "source": "storge",
+    "target": "eleos",
+    "type": "ally",
+    "note": "Protective care and compassion share the hearth."
+  },
+  {
+    "source": "anesis",
+    "target": "merimna",
+    "type": "rival",
+    "note": "Relief loosens anxiety's endless thread."
+  },
+  {
+    "source": "hesychia",
+    "target": "mania",
+    "type": "rival",
+    "note": "Stillness opposes unbounded acceleration."
+  },
+  {
+    "source": "metameleia",
+    "target": "aidos",
+    "type": "ally",
+    "note": "Repair frees reverence from humiliation."
+  },
+  {
+    "source": "metameleia",
+    "target": "nemesis",
+    "type": "ally",
+    "note": "Accountable repair answers proportionate correction."
+  },
+  {
+    "source": "lethe",
+    "target": "penthos",
+    "type": "moderates",
+    "note": "Merciful fading may soften grief without erasing love."
+  },
+  {
+    "source": "horme",
+    "target": "aporia",
+    "type": "moderates",
+    "note": "A reversible first step releases honest doubt from paralysis."
+  },
+  {
+    "source": "mania",
+    "target": "eros",
+    "type": "transforms_into",
+    "note": "Mania can appear as the excess of desire."
+  },
+  {
+    "source": "mania",
+    "target": "orge",
+    "type": "transforms_into",
+    "note": "Mania can appear as the excess of anger."
+  },
+  {
+    "source": "mania",
+    "target": "thauma",
+    "type": "transforms_into",
+    "note": "Mania can appear as the excess of wonder."
+  },
+  {
+    "source": "mania",
+    "target": "hedone",
+    "type": "transforms_into",
+    "note": "Mania can appear as the excess of pleasure."
+  },
+  {
+    "source": "mania",
+    "target": "phantasia",
+    "type": "transforms_into",
+    "note": "Mania can appear as the excess of imagination."
+  },
+  {
+    "source": "sophrosyne",
+    "target": "mania",
+    "type": "moderates",
+    "note": "Measure gives each accelerating flame a vessel."
+  },
+  {
+    "source": "bdelugmia",
+    "target": "eleos",
+    "type": "rival",
+    "note": "Protective repulsion must not erase compassion or dignity."
+  },
+  {
+    "source": "euphrosyne",
+    "target": "penthos",
+    "type": "mirror",
+    "note": "Shared joy and grief may inhabit the same memorial circle."
+  },
+  {
+    "source": "eudaimonia",
+    "target": "euthymia",
+    "type": "ally",
+    "note": "Flourishing includes durable ordinary contentment."
+  },
+  {
+    "source": "euthymia",
+    "target": "anesis",
+    "type": "ally",
+    "note": "Steady ease welcomes relief after labor."
+  },
+  {
+    "source": "thauma",
+    "target": "ekplexis",
+    "type": "mirror",
+    "note": "Enduring wonder mirrors sudden astonishment."
+  },
+  {
+    "source": "aesthesia",
+    "target": "algos",
+    "type": "awakens",
+    "note": "The first pain reveals harm as felt difference."
+  },
+  {
+    "source": "aesthesia",
+    "target": "hedone",
+    "type": "awakens",
+    "note": "Relief and pleasure draw life toward sustaining conditions."
+  },
+  {
+    "source": "melanthos",
+    "target": "hydros",
+    "type": "ally",
+    "note": "Together they prepare organic frameworks and living waters."
+  },
+  {
+    "source": "melanthos",
+    "target": "azotos",
+    "type": "ally",
+    "note": "Their bonds enter proteins and inherited patterns."
+  },
+  {
+    "source": "melanthos",
+    "target": "oxys",
+    "type": "ally",
+    "note": "Their exchanges release and store living energy."
+  },
+  {
+    "source": "melanthos",
+    "target": "phosphoros",
+    "type": "ally",
+    "note": "Their frameworks build membranes and inherited scripts."
+  },
+  {
+    "source": "melanthos",
+    "target": "theion",
+    "type": "ally",
+    "note": "Sulfurous bonds help folded carbon forms endure."
+  },
+  {
+    "source": "hydros",
+    "target": "oxys",
+    "type": "ally",
+    "note": "Their union gathers the ancient waters."
+  },
+  {
+    "source": "azotos",
+    "target": "phosphoros",
+    "type": "ally",
+    "note": "Their compounds support inheritance and growth."
+  },
+  {
+    "source": "oxys",
+    "target": "phosphoros",
+    "type": "ally",
+    "note": "Their chemistry carries transferable living energy."
+  },
+  {
+    "source": "theion",
+    "target": "aesthesia",
+    "type": "awakens",
+    "note": "At ancient vents sulfurous transformations help prepare living form."
+  },
+  {
+    "source": "phosphoros",
+    "target": "aesthesia",
+    "type": "awakens",
+    "note": "Membrane-bearing chemistry prepares sacred boundaries."
+  },
+  {
+    "source": "melanthos",
+    "target": "aesthesia",
+    "type": "awakens",
+    "note": "Carbon frameworks prepare the matter in which experience will awaken."
+  }
+]

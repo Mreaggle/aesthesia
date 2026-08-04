@@ -1,0 +1,55 @@
+# Aesthesia — Executable Plan
+
+This ExecPlan is the living implementation record for the canonical repository.
+
+## Objective
+
+Publish the international home of Aesthesia: five complete books of _The Aesthesiad_, the complete structured pantheon and relationships, English canon with foundational Brazilian Portuguese localization, an accessible static Astro site, art assets or explicit fallbacks, automated validation, and GitHub Pages publication.
+
+## Workstreams
+
+- [x] Read workspace instructions and image-generation workflow.
+- [x] Establish the writable `aesthesia/` Git repository and canonical directory structure.
+- [x] Configure Astro, strict TypeScript, schemas, linting, formatting, testing, PWA, print/export, and deployment.
+- [x] Write and validate Books I–V (prologue, 8–12 cantos, epilogue, at least 6,000 English words each).
+- [x] Build the complete pantheon, individual pages, graph, chronology, messengers, twelve rites, glossary, and institutional texts.
+- [x] Complete English public content and required pt-BR localization.
+- [x] Save the art style bible and final prompts for every deity, book, and requested scene.
+- [x] Generate and correct Aesthesia, Psyche, and Eros, freeze the 12th–14th-century master direction, and complete every requested image below the USD 7 threshold.
+- [x] Implement the home, reader, encyclopedia, manuscript-style graph, chronology, gallery, glossary, rites, search, reading settings, RSS, sitemap, offline support, and accessible responsive navigation.
+- [x] Add governance, contribution, security, conduct, dual licenses, templates, CI, and Pages workflow.
+- [x] Run prohibited-language audit, data validations, lint, typecheck, unit tests, Playwright, link checks, and production build.
+- [ ] Commit and publish `Mreaggle/aesthesia` with the `The First Illumination` release if remote authentication is valid.
+
+## Acceptance Checks
+
+- Every deity has complete metadata, a route, links, alt text, prompt, and either a generated WebP or an unmistakably labeled fallback.
+- Every relationship endpoint exists and uses an allowed type.
+- Every book carries continuous narrative and all requested literary and metadata elements.
+- Public prose contains none of the prohibited methodological framings or health promises.
+- English is complete; pt-BR includes interface, official names, glossary, summaries, and institutional pages.
+- The site needs no backend or secret and remains keyboard-accessible, printable, responsive, and reduced-motion aware.
+
+## Progress Log
+
+- 2026-08-04: Loaded local RTK and image-generation rules.
+- 2026-08-04: Root `.git` was an empty read-only mount; created the actual repository at `/home/aesthesis/aesthesia`.
+- 2026-08-04: GitHub credentials were present but invalid. Remote publication remains pending a final authenticated attempt.
+- 2026-08-04: Parallel work began for Books I–II, Books III–V, and pantheon/localization/art-prompt data.
+- 2026-08-04: Completed five books, 61 deities (including the Six Foundations), 85 relations, 18 chronology events, 12 rites, and foundational pt-BR localization.
+- 2026-08-04: User refined the art direction. Repainted the validation trio, froze authentic Romanesque/early Gothic manuscript illumination, and generated all 71 final images in PNG and WebP.
+- 2026-08-04: Migrated the implementation to Astro 7 and Node 22. Production dependency audit reports zero vulnerabilities.
+
+## Verification Log
+
+- 2026-08-04: Formatting and ESLint passed.
+- 2026-08-04: Astro strict type/content check passed with zero errors and zero warnings.
+- 2026-08-04: Pantheon, relationship, translation, book, generated-art, alt-text, and prohibited-language validators passed.
+- 2026-08-04: Vitest passed all 3 data/canon tests.
+- 2026-08-04: Production build generated 77 static pages and the link audit passed.
+- 2026-08-04: Playwright passed all 4 desktop/mobile navigation and localization tests.
+- 2026-08-04: npm production and complete dependency audits reported zero vulnerabilities.
+
+## Publication Log
+
+Pending remote availability and authentication checks.

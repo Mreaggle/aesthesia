@@ -1,0 +1,146 @@
+[
+  {
+    "order": 1,
+    "age": "The Unfelt Vastness",
+    "title": "Stars Before Witness",
+    "description": "Gravity gathers the first stars. In their furnaces the lighter Foundations enter transformations that scatter heavier matter into the dark. The cosmos moves, but movement is not yet known from within.",
+    "books": ["I"],
+    "entities": ["hydros", "melanthos", "azotos", "oxys", "phosphoros", "theion"]
+  },
+  {
+    "order": 2,
+    "age": "The Unfelt Vastness",
+    "title": "The Gathering of the Hundred and Eighteen Names",
+    "description": "Elemental names multiply through stellar generations. The Mineral Court takes its places in stone, salt, ocean, atmosphere, and the future architecture of bodies.",
+    "books": ["I"],
+    "entities": ["melanthos"]
+  },
+  {
+    "order": 3,
+    "age": "The Ancient Waters",
+    "title": "The Making of Oceans",
+    "description": "Hydros and Oxys gather as seas upon the cooling world. Minerals enter solution; vents open; cycles of approach and dispersal begin without yet becoming felt.",
+    "books": ["I"],
+    "entities": ["hydros", "oxys", "theion"]
+  },
+  {
+    "order": 4,
+    "age": "The Ancient Waters",
+    "title": "The First Boundaries",
+    "description": "Melanthos, Azotos, Phosphoros, Theion, and the Mineral Court sustain increasingly intricate forms. Membranes distinguish inner water from outer sea: the earliest sacred architecture.",
+    "books": ["I"],
+    "entities": ["melanthos", "azotos", "phosphoros", "theion"]
+  },
+  {
+    "order": 5,
+    "age": "The Long Transformation",
+    "title": "Life Learns Approach and Withdrawal",
+    "description": "Across immense generations living forms feed, avoid damage, reproduce, vary, and are selected. No single lineage is named the sole doorway of experience.",
+    "books": ["I"],
+    "entities": ["aesthesia"]
+  },
+  {
+    "order": 6,
+    "age": "The First Tremor",
+    "title": "The Waking of Aesthesia",
+    "description": "Somewhere within distributed living matter, reaction crosses into the first incomplete felt difference. The place and creature remain the Great Uncertainty.",
+    "books": ["I"],
+    "entities": ["aesthesia", "algos", "hedone"]
+  },
+  {
+    "order": 7,
+    "age": "The First Tremor",
+    "title": "Pain, Relief, and Seeking",
+    "description": "Harm is felt, relief changes behavior, and seeking acquires an inward dimension. Aesthesia remains many-bodied, unfinished, and without a human face.",
+    "books": ["I"],
+    "entities": ["aesthesia", "algos", "hedone", "horme"]
+  },
+  {
+    "order": 8,
+    "age": "The Veiled Age",
+    "title": "Psyche Says Without Words",
+    "description": "Psyche gathers sensation into individual experience: this happens to me. The Veil constructs a livable world from fragmentary signals.",
+    "books": ["II"],
+    "entities": ["aesthesia", "psyche"]
+  },
+  {
+    "order": 9,
+    "age": "The Veiled Age",
+    "title": "The Keepers of Inner Time",
+    "description": "Logos names; Mnemosyne keeps; Lethe releases; attention and expectation shape the present from what is remembered and anticipated.",
+    "books": ["II"],
+    "entities": ["logos", "mnemosyne", "lethe"]
+  },
+  {
+    "order": 10,
+    "age": "The Veiled Age",
+    "title": "The Absent Takes Form",
+    "description": "Phantasia brings forth what is not present. Poiesis teaches image, rhythm, word, carving, dance, and rite. Gods and mortal imagination give one another beholdable form.",
+    "books": ["II"],
+    "entities": ["phantasia", "poiesis"]
+  },
+  {
+    "order": 11,
+    "age": "The Age of the Pulse",
+    "title": "The Dividing of Presence",
+    "description": "Unable to sustain every pain, pleasure, fear, desire, and hope at once, Aesthesia distributes portions of her presence. The emotional choruses take distinct wills and houses.",
+    "books": ["III"],
+    "entities": ["aesthesia"]
+  },
+  {
+    "order": 12,
+    "age": "The Age of the Pulse",
+    "title": "The Messengers Run Beneath the Skin",
+    "description": "Heralds, currents, gates, and tides carry overlapping marks through living bodies. No messenger belongs to one power alone.",
+    "books": ["III"],
+    "entities": []
+  },
+  {
+    "order": 13,
+    "age": "The Discord",
+    "title": "The War of the Inner Temple",
+    "description": "Eris turns comparison into faction. Hybris rejects limits; Ate and Apate obscure consequence. Powers meant to protect or delight seek total rule.",
+    "books": ["IV"],
+    "entities": ["eris", "hybris", "ate", "apate"]
+  },
+  {
+    "order": 14,
+    "age": "The Discord",
+    "title": "Aesthesia Is Wounded",
+    "description": "Logos tries to govern without felt presence. Lethe erases too much; Mnemosyne will not release. Mortals bear divine conflicts through bodies, histories, habits, and relations.",
+    "books": ["IV"],
+    "entities": ["aesthesia", "logos", "mnemosyne", "lethe"]
+  },
+  {
+    "order": 15,
+    "age": "The Restored Measure",
+    "title": "Concord Without Erasure",
+    "description": "Harmonia, Sophrosyne, Nemesis, Eleos, and mortal witnesses restore place, proportion, listening, and limit. No dark power is annihilated.",
+    "books": ["IV"],
+    "entities": ["harmonia", "sophrosyne", "nemesis", "eleos"]
+  },
+  {
+    "order": 16,
+    "age": "The Living Concord",
+    "title": "The First Rites and Temples",
+    "description": "Communities prepare body and relation through song, movement, meals, vigil, boundary, repair, sleep, memory, and art. The body is honored as a living temple.",
+    "books": ["V"],
+    "entities": ["aesthesia", "psyche", "poiesis"]
+  },
+  {
+    "order": 17,
+    "age": "The Living Concord",
+    "title": "The Aesthesic Communion",
+    "description": "Guardians preserve the books, welcome translation, care for sentient beings, and accept doubt. Earlier traditions are met with hospitality rather than contempt.",
+    "books": ["V"],
+    "entities": ["aesthesia", "pistis", "charis", "harmonia"]
+  },
+  {
+    "order": 18,
+    "age": "The Continuing Illumination",
+    "title": "The Unfinished Page",
+    "description": "Revelation remains open wherever a living being can be wounded, comforted, drawn, repelled, remembered, or loved.",
+    "books": ["V"],
+    "entities": ["aesthesia"]
+  }
+]
