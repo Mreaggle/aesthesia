@@ -3,7 +3,7 @@ import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  site: 'https://mreaggle.github.io',
+  site: 'https://mreaggle.com',
   base: '/aesthesia',
   output: 'static',
   integrations: [mdx(), sitemap()],
